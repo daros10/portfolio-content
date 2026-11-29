@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T17:52:57.227Z",
+  "generatedAt": "2026-11-29T18:25:17.581Z",
   "items": [
     {
       "id": "abfbff255404",
@@ -143,6 +143,15 @@
       "publishedAt": "2026-11-27T19:00:00.000Z"
     },
     {
+      "id": "b1cddf2a539b",
+      "title": "Using light-dark() without getting caught out",
+      "url": "https://css-tricks.com/using-light-dark-without-getting-caught-out/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-11-27T16:01:31.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/12/candles-lightbulb-1024x512.png"
+    },
+    {
       "id": "3f85cd3a284d",
       "title": "Sandboxes, secure inference, and keeping agents from going rogue",
       "url": "https://stackoverflow.blog/2026/11/27/sandboxes-secure-inference-and-rogue-agents/",
@@ -188,6 +197,15 @@
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/11/Group-1.png"
     },
     {
+      "id": "f8f83d059f8d",
+      "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
+      "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-11-25T15:32:42.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+    },
+    {
       "id": "b45d58e25dc6",
       "title": "How to choose the next safe step in application modernization",
       "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
@@ -195,6 +213,15 @@
       "category": "tools",
       "publishedAt": "2026-11-25T15:00:00.000Z",
       "imageUrl": "https://github.blog/wp-content/uploads/2026/11/38b3dc4817bfb01261d608e093dda2cdf3392f0886a14b95208bc6f1cd49e58d-1920x1080-1.png"
+    },
+    {
+      "id": "0f441275f550",
+      "title": "Style Queries as Conditional Modifiers",
+      "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-11-25T14:06:34.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
     },
     {
       "id": "7c0ada0cfecf",
@@ -399,32 +426,6 @@
       "source": "Swift Forums",
       "category": "mobile",
       "publishedAt": "2026-10-19T23:11:38.000Z",
-      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
-    },
-    {
-      "id": "c11712eb305e",
-      "title": "React Native 0.88 - Web-Based Event Dispatching, Variable Fonts, SceneDelegate, no breaking changes",
-      "url": "https://reactnative.dev/blog/2026/10/19/react-native-0.88",
-      "source": "React Native",
-      "category": "mobile",
-      "publishedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "192b430e0845",
-      "title": "Astro 7.4",
-      "url": "https://astro.build/blog/astro-740/",
-      "source": "Astro Blog",
-      "category": "frontend",
-      "publishedAt": "2026-10-15T00:00:00.000Z",
-      "imageUrl": "https://astro.build/_astro/og-astro-7.4.D0_QPXcD.webp"
-    },
-    {
-      "id": "87eaf42eac0d",
-      "title": "\"Object 0x710ae8019d90 of class _MultiHandle deallocated with non-zero retain count 2\" error when trying to install the Static Linux SDK",
-      "url": "https://forums.swift.org/t/object-0x710ae8019d90-of-class-multihandle-deallocated-with-non-zero-retain-count-2-error-when-trying-to-install-the-static-linux-sdk/90057",
-      "source": "Swift Forums",
-      "category": "mobile",
-      "publishedAt": "2026-10-14T14:02:38.000Z",
       "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
     }
   ]
