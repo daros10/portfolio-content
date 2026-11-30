@@ -1,6 +1,114 @@
 {
-  "generatedAt": "2026-11-29T18:25:17.581Z",
+  "generatedAt": "2026-11-30T23:01:17.841Z",
   "items": [
+    {
+      "id": "f7068894edf5",
+      "title": "Designing Custom Evaluation Metrics in ADK for NL2SQL Data Agents",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-custom-evaluation-metrics-in-adk-for-nl2sql-data-agents/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-01T03:44:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/designing-custom-evaluation-metrics-in-adk-f.max-600x600.jpg"
+    },
+    {
+      "id": "a04fc40be6a7",
+      "title": "This Week in Spring - December 1st, 2026",
+      "url": "https://spring.io/blog/2026/12/01/this-week-in-spring-december-1st-2026",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-01T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "7d2ca2b8649f",
+      "title": "More agents, fewer blind spots: Inside GitHub Copilot code review",
+      "url": "https://github.blog/ai-and-ml/github-copilot/more-agents-fewer-blind-spots-inside-github-copilot-code-review/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-11-30T17:30:00.000Z",
+      "imageUrl": "https://github.blog/wp-content/uploads/2026/11/mixing-benefit-critical-budget.png?resize=1024%2C559"
+    },
+    {
+      "id": "60f2d6dce4a9",
+      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
+      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "tools",
+      "publishedAt": "2026-11-30T17:01:05.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg"
+    },
+    {
+      "id": "bfe2889e22df",
+      "title": "How agents are reshaping software engineering",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-antigravity-varun-mohan/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Varun_Antigravity_Hero_2784x156.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "ba722fd91068",
+      "title": "What’s new in AI infrastructure and orchestration in November",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_in_AI_infrastructure.max-600x600.jpg"
+    },
+    {
+      "id": "1ead9ef20f2b",
+      "title": "Govern AI agents on GKE: a deep dive into Gemini platform agent governance",
+      "url": "https://cloud.google.com/blog/products/networking/govern-ai-agents-for-gke-with-agent-gateway/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_F9ctA1d.max-1000x1000.png"
+    },
+    {
+      "id": "29c09e165e98",
+      "title": "Kodee’s Kotlin Roundup: Build Your Next App With One Prompt, a New Coroutines Course, and Kotlin on LinkedIn",
+      "url": "https://blog.jetbrains.com/kotlin/2026/11/kodee-s-kotlin-roundup-build-your-next-app-with-one-prompt-a-new-coroutines-course-and-kotlin-on-linkedin/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-11-30T16:05:02.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/11/image-hd-1.jpg"
+    },
+    {
+      "id": "108c94cd988f",
+      "title": "Private vulnerability reporting is reshaping open source security on GitHub",
+      "url": "https://github.blog/security/vulnerability-research/private-vulnerability-reporting-is-reshaping-open-source-security-on-github/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-11-30T16:00:00.000Z",
+      "imageUrl": "https://github.blog/wp-content/uploads/2026/11/pvr-adoption-over-time.png?resize=1024%2C576"
+    },
+    {
+      "id": "edc6d3799d60",
+      "title": "We're rolling out a new model training control for Search Services History.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T15:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "73404383dced",
+      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
+      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-11-30T10:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/desktop-wallpaper-calendars-december-2026/dec-26-home-sweet-gingerbread-home-preview.png"
+    },
+    {
+      "id": "b4a75c28a646",
+      "title": "From ChatMemory to the Session API in Spring AI 2.1",
+      "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+      "source": "Spring Blog",
+      "category": "ai",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "imageUrl": "https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20261127/session-log-and-view.svg"
+    },
     {
       "id": "abfbff255404",
       "title": "Introducing the Kotlin Security Newsletter",
@@ -9,15 +117,6 @@
       "category": "languages",
       "publishedAt": "2026-11-27T13:56:11.000Z",
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/11/image-76.png"
-    },
-    {
-      "id": "d8fe47121776",
-      "title": "Decision Models in Spring AI 2.1: Yes, No, and How Sure",
-      "url": "https://spring.io/blog/2026/11/26/spring-ai-decision-models-guardrails-judges",
-      "source": "Spring Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-26T00:00:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20261119/decision-triage-example.svg"
     },
     {
       "id": "20cfc938493f",
@@ -47,24 +146,6 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp"
     },
     {
-      "id": "307ec7853a39",
-      "title": "These are the gifts developers will actually want",
-      "url": "https://github.blog/news-insights/company-news/these-are-the-gifts-developers-will-actually-want/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-11-24T16:00:00.000Z",
-      "imageUrl": "https://github.blog/wp-content/uploads/2026/11/Universe-4-4.jpg?resize=1024%2C576"
-    },
-    {
-      "id": "5416011d3855",
-      "title": "Enabling zero trust: ALLEN’s move to Chrome Enterprise Premium",
-      "url": "https://cloud.google.com/blog/products/chrome-enterprise/enabling-zero-trust-allens-move-to-chrome-enterprise-premium/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-11-24T15:02:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/28803_CHEC_ALLEN_Career_Institute_BlogHeader.max-600x600.png"
-    },
-    {
       "id": "f14a6f6dfd19",
       "title": "From spectrum to structure: Identifying molecules with Mass Spec Skills for Google Antigravity",
       "url": "https://deepmind.google/blog/interpreting-mass-spectra-with-google-antigravity/",
@@ -74,73 +155,55 @@
       "imageUrl": "https://lh3.googleusercontent.com/CtAfS_JWygw2R9cuDNty3xd0S4WFRzVew1vtNDiPaN1ZOGa88hCwTiCLxtgCtpSFER2t3jFO-moRkPnQYPjXziNgMvKHVc0wkOkzBTdGRoOYL3Ld=w528-h297-n-nu-rw-lo"
     },
     {
-      "id": "a283193da833",
-      "title": "Human in the Loop with Spring AI 2.1: Tool Calls That Survive a Restart",
-      "url": "https://spring.io/blog/2026/11/24/spring-ai-tool-call-confirmation-park-resume",
+      "id": "b747cbe8860f",
+      "title": "AWS Interconnect - last mile is now generally available with AT&T",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/interconnect-last-mile-ga-att/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-11-30T19:30:00.000Z"
+    },
+    {
+      "id": "c0a2066dc397",
+      "title": "CSS timeline-scope: One Scroll, Multiple Carousels",
+      "url": "https://css-tricks.com/css-timeline-scope-multiple-carousels/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-11-30T14:51:09.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2019/12/carousel-slides.png"
+    },
+    {
+      "id": "8446e0d64275",
+      "title": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "88e38fad9bcb",
+      "title": "AWS Quick now catches what changes in your work and follows up the way you would (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-proactive-capabilities/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-11-30T02:51:00.000Z"
+    },
+    {
+      "id": "56afbc202092",
+      "title": "What's new in Astro - November 2026",
+      "url": "https://astro.build/blog/whats-new-november-2026/",
+      "source": "Astro Blog",
+      "category": "frontend",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "imageUrl": "https://astro.build/_astro/og.DO42NQOe.webp"
+    },
+    {
+      "id": "80c04cc008c5",
+      "title": "Spring Office Hours Podcast: S5E31 - Spring Boot 4.2 Release Party with Phil Webb",
+      "url": "https://spring.io/blog/2026/11/30/spring-office-hours-podcast-S5E31",
       "source": "Spring Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-24T00:00:00.000Z",
-      "imageUrl": "https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20261126/tool-call-confirmation-sequence.svg"
-    },
-    {
-      "id": "39c2da17cef6",
-      "title": "A more tailored Google Search that’s uniquely yours",
-      "url": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "0703d1f701e4",
-      "title": "Data + AI Anywhere: AlloyDB Omni integration with local models",
-      "url": "https://cloud.google.com/blog/products/databases/alloydb-omni-integration-with-local-models/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-11-23T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_alloydb-omni-local-models.max-1000x1000.png"
-    },
-    {
-      "id": "61dcf1169479",
-      "title": "Finding faster quantum algorithms with agents and formal verification",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "source": "DeepMind",
-      "category": "ai",
-      "publishedAt": "2026-11-23T16:59:40.000Z",
-      "imageUrl": "https://lh3.googleusercontent.com/jIoM2lo98EDqLMQjIaXBlXPmXgPbUPpM2GgtXcDsGekZBOPUY41IjBsnuZIhLac7MSOuRkklNBsp20a5M25oDz-xTIY0BIqoBxUqmmXvEHwlM3MJJw=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "id": "9f50a7fbeba1",
-      "title": "Probing DNS at Cloudflare",
-      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-11-23T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNSAD6F3PP947NHEMWKBFV.png"
-    },
-    {
-      "id": "82168ff4d9ea",
-      "title": "Amazon Timestream for InfluxDB 3 now supports heterogeneous clusters",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/influxdb-heterogeneous-cluster/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-11-27T22:30:00.000Z"
-    },
-    {
-      "id": "3267c8167238",
-      "title": "Amazon CloudWatch announces basic OpenTelemetry enrichment at no additional cost",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-opentelemetry-enrichment/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-11-27T21:03:00.000Z"
-    },
-    {
-      "id": "3c739c306ba7",
-      "title": "Amazon Neptune introduces Neptune Graph Sessions, smaller graphs designed for agents that scale to zero and resume automatically",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-11-27T19:00:00.000Z"
+      "category": "backend",
+      "publishedAt": "2026-11-30T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
       "id": "b1cddf2a539b",
@@ -188,15 +251,6 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.2.0%20(Alpha)"
     },
     {
-      "id": "d71cbf26a999",
-      "title": "Kotlin Heroes: Episode 15 – Anniversary Edition",
-      "url": "https://blog.jetbrains.com/kotlin/2026/11/kotlin-heroes-episode-15-anniversary-edition/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-25T17:30:19.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/11/Group-1.png"
-    },
-    {
       "id": "f8f83d059f8d",
       "title": "RSS Club: Preview Art-Directed Scrollytelling Article",
       "url": "https://css-tricks.com/rss-club-preview-art-directed-scrollytelling-article/",
@@ -204,24 +258,6 @@
       "category": "frontend",
       "publishedAt": "2026-11-25T15:32:42.000Z",
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-    },
-    {
-      "id": "b45d58e25dc6",
-      "title": "How to choose the next safe step in application modernization",
-      "url": "https://github.blog/ai-and-ml/github-copilot/how-to-choose-the-next-safe-step-in-application-modernization/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-11-25T15:00:00.000Z",
-      "imageUrl": "https://github.blog/wp-content/uploads/2026/11/38b3dc4817bfb01261d608e093dda2cdf3392f0886a14b95208bc6f1cd49e58d-1920x1080-1.png"
-    },
-    {
-      "id": "0f441275f550",
-      "title": "Style Queries as Conditional Modifiers",
-      "url": "https://css-tricks.com/css-style-queries-as-conditional-modifiers/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-11-25T14:06:34.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2022/10/container-style-queries.png"
     },
     {
       "id": "7c0ada0cfecf",
@@ -232,12 +268,13 @@
       "publishedAt": "2026-11-24T17:01:51.000Z"
     },
     {
-      "id": "db193f283658",
-      "title": "Kubernetes v1.38 Sneak Peek",
-      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
-      "source": "Kubernetes Blog",
+      "id": "9f50a7fbeba1",
+      "title": "Probing DNS at Cloudflare",
+      "url": "https://blog.cloudflare.com/probing-dns-at-cloudflare/",
+      "source": "Cloudflare Blog",
       "category": "cloud",
-      "publishedAt": "2026-11-23T16:00:00.000Z"
+      "publishedAt": "2026-11-23T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M7XNSAD6F3PP947NHEMWKBFV.png"
     },
     {
       "id": "f93ea93941f6",
@@ -273,25 +310,15 @@
       "source": "Apple Developer",
       "category": "mobile",
       "publishedAt": "2026-11-18T14:00:18.000Z",
-      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/17485106-BDD1-4988-9B7B-F95BC2AFFE79/2048.jpeg"
+      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/17485106-BDD1-4988-9B7B-F95BC2AFFE79/1024.png"
     },
     {
-      "id": "72fd99be9787",
-      "title": "Scheduling the removal of the kube-proxy IPVS backend",
-      "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
+      "id": "db193f283658",
+      "title": "Kubernetes v1.38 Sneak Peek",
+      "url": "https://kubernetes.io/blog/2026/11/23/kubernetes-v1-38-sneak-peek/",
       "source": "Kubernetes Blog",
-      "category": "backend",
-      "publishedAt": "2026-11-16T18:35:00.000Z",
-      "imageUrl": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/ipvs-vs-nftables.svg"
-    },
-    {
-      "id": "427a44748fe9",
-      "title": "Enabling the parallel frontend on nightly",
-      "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "imageUrl": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/nalgebra-0.33.png"
+      "category": "cloud",
+      "publishedAt": "2026-11-23T16:00:00.000Z"
     },
     {
       "id": "dddbbe9eaa15",
@@ -348,13 +375,22 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.1.1%20(Alpha)"
     },
     {
-      "id": "a3f795d16cf8",
-      "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
-      "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
-      "category": "tools",
-      "publishedAt": "2026-11-09T17:01:02.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/466/1*zkhDdQjtUryvyXdFAoMJoQ.png"
+      "id": "72fd99be9787",
+      "title": "Scheduling the removal of the kube-proxy IPVS backend",
+      "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
+      "source": "Kubernetes Blog",
+      "category": "backend",
+      "publishedAt": "2026-11-16T18:35:00.000Z",
+      "imageUrl": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/ipvs-vs-nftables.svg"
+    },
+    {
+      "id": "427a44748fe9",
+      "title": "Enabling the parallel frontend on nightly",
+      "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
+      "source": "Rust Blog",
+      "category": "languages",
+      "publishedAt": "2026-11-16T00:00:00.000Z",
+      "imageUrl": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/nalgebra-0.33.png"
     },
     {
       "id": "6d2e94a4c8bd",
@@ -384,49 +420,13 @@
       "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
     },
     {
-      "id": "67b8c97dc4a8",
-      "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture ⚡",
-      "url": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-11-06T15:01:04.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*SyiJrP7RFTeoCV7C3mXyKQ.png"
-    },
-    {
-      "id": "aed4d9c60c01",
-      "title": "A new Go API for JSON",
-      "url": "https://go.dev/blog/jsonv2",
-      "source": "Go Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
-    },
-    {
-      "id": "02eb758bb46a",
-      "title": "What's new in Astro - October 2026",
-      "url": "https://astro.build/blog/whats-new-october-2026/",
-      "source": "Astro Blog",
-      "category": "frontend",
-      "publishedAt": "2026-10-31T00:00:00.000Z",
-      "imageUrl": "https://astro.build/_astro/og.m5r1T33i.webp"
-    },
-    {
-      "id": "56a7035cf57d",
-      "title": "From running edge-rendered Angular apps on Cloudflare Workers to crafting lifelike speech with…",
-      "url": "https://blog.angular.dev/from-running-edge-rendered-angular-apps-on-cloudflare-workers-to-crafting-lifelike-speech-with-67513b4b85e1?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-10-23T14:58:56.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*B3UyEwp9pIBKdU-anBraJQ.png"
-    },
-    {
-      "id": "6f41e119c0a1",
-      "title": "Slim source distributions via SwiftPM registries: a use case for exact version matching",
-      "url": "https://forums.swift.org/t/slim-source-distributions-via-swiftpm-registries-a-use-case-for-exact-version-matching/90155",
-      "source": "Swift Forums",
-      "category": "mobile",
-      "publishedAt": "2026-10-19T23:11:38.000Z",
-      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
+      "id": "a3f795d16cf8",
+      "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
+      "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "tools",
+      "publishedAt": "2026-11-09T17:01:02.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/466/1*zkhDdQjtUryvyXdFAoMJoQ.png"
     }
   ]
 }
