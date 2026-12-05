@@ -1,14 +1,23 @@
 {
-  "generatedAt": "2026-12-04T18:34:56.840Z",
+  "generatedAt": "2026-12-05T18:32:43.595Z",
   "items": [
     {
-      "id": "0f6ab336be4a",
-      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "id": "b009524e7370",
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "source": "TypeScript DevBlog",
+      "category": "languages",
+      "publishedAt": "2026-12-04T18:47:44.000Z",
+      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
+    },
+    {
+      "id": "5355cab5df7b",
+      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
+      "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
       "source": "Google Cloud Blog",
-      "category": "ai",
+      "category": "cloud",
       "publishedAt": "2026-12-04T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_arch.max-1000x1000.png"
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Sample_BBK_GCUL_Architecture_JHSsSUJ.max-1000x1000.png"
     },
     {
       "id": "eb253928e4b6",
@@ -173,6 +182,23 @@
       "imageUrl": "https://files.smashing.media/articles/desktop-wallpaper-calendars-december-2026/dec-26-home-sweet-gingerbread-home-preview.png"
     },
     {
+      "id": "819f28e69b8a",
+      "title": "Joint statement from OpenAI and Anthropic on recent advances in cryptography",
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-05T09:00:00.000Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2MJtI9kaVZZBILsFWfrO3Y/820e9939bd9ffdd70ee79e74cca8b6de/joint-statement-openai-anthropic-cryptography-social.png?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "efbdac75a6dd",
+      "title": "AWS Interconnect - last mile is now generally available with Megaport",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/interconnect-last-mile-ga-megaport/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-04T22:55:00.000Z"
+    },
+    {
       "id": "1b5e282256d9",
       "title": "Docker and the move to post-quantum cryptography",
       "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
@@ -218,6 +244,15 @@
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
+      "id": "983acf62ebd0",
+      "title": "The first beta of Android 18",
+      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-04T00:00:00.000Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_178_The_First_Beta_of_Android_18_DESIGN_Header_and_metadata_6c20f654c2_Z2aoDQH.webp"
+    },
+    {
       "id": "8f44cc31907a",
       "title": "Managed Secrets with Spring Vault revisited",
       "url": "https://spring.io/blog/2026/12/04/vault-managed-secrets-revisited",
@@ -254,14 +289,6 @@
       "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
-      "id": "0cc8b376f249",
-      "title": "AWS Cloud WAN now supports Policy Dry Run",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-cloud-wan-policy-dry-run/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-02T20:00:00.000Z"
-    },
-    {
       "id": "42e8d7a1a403",
       "title": "Closing the knowledge loop",
       "url": "https://stackoverflow.blog/2026/12/02/closing-the-knowledge-loop/",
@@ -269,14 +296,6 @@
       "category": "tools",
       "publishedAt": "2026-12-02T18:19:00.000Z",
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/9ad7ddafcb719f34bb720dd4265f3b2731c40cbb-1200x630.png?w=1200&h=630&auto=format"
-    },
-    {
-      "id": "1c4474349bc5",
-      "title": "Announcing database branching for Amazon Aurora PostgreSQL (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-postgresql-branching-preview/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-02T16:00:00.000Z"
     },
     {
       "id": "664c2adf6afd",
@@ -387,15 +406,6 @@
       "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
     },
     {
-      "id": "7a380725c666",
-      "title": "Expanding Android developer verification in 2027",
-      "url": "https://developer.android.com/blog/posts/android-developer-verification-2027",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-11-19T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_139_Android_developer_verification_Going_global_together_Strapi_01_png_12aa1e5aae_oj9p3.webp"
-    },
-    {
       "id": "a3f795d16cf8",
       "title": "Fact-Checking at Scale: Building a More Accurate and Efficient Synopsis Factuality System",
       "url": "https://netflixtechblog.com/fact-checking-at-scale-building-a-more-accurate-and-efficient-synopsis-factuality-system-d7d85859d808?source=rss----2615bd06b42e---4",
@@ -421,15 +431,6 @@
       "category": "languages",
       "publishedAt": "2026-11-10T00:00:00.000Z",
       "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
-    },
-    {
-      "id": "67b8c97dc4a8",
-      "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture ⚡",
-      "url": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-11-06T15:01:04.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*SyiJrP7RFTeoCV7C3mXyKQ.png"
     }
   ]
 }
