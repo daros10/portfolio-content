@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T18:32:43.595Z",
+  "generatedAt": "2026-12-06T18:25:20.921Z",
   "items": [
     {
       "id": "b009524e7370",
@@ -11,13 +11,22 @@
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
     },
     {
-      "id": "5355cab5df7b",
-      "title": "Modernizing cross-border payment settlement with Google Cloud Universal Ledger",
-      "url": "https://cloud.google.com/blog/topics/financial-services/modernizing-cross-border-payment-settlement-with-google-cloud-universal-ledger/",
+      "id": "6d7526357c23",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
       "source": "Google Cloud Blog",
       "category": "cloud",
       "publishedAt": "2026-12-04T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Sample_BBK_GCUL_Architecture_JHSsSUJ.max-1000x1000.png"
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_google_cloud_pill_muted_2436x1200.max-600x600.png"
+    },
+    {
+      "id": "0f6ab336be4a",
+      "title": "Add a knowledge and context layer to Gemini with the Neo4j Agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/add-knowledge-graphs-to-your-context-layer-in-gemini-with-the-neo4j-agent/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-04T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_arch.max-1000x1000.png"
     },
     {
       "id": "eb253928e4b6",
@@ -215,15 +224,6 @@
       "category": "cloud",
       "publishedAt": "2026-12-04T17:00:00.000Z",
       "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Google_Cloud_Consulting.max-2500x2500.jpg"
-    },
-    {
-      "id": "b6f33a9158c6",
-      "title": "How GKE customers use Managed Lustre to keep accelerators busy during AI training and inference",
-      "url": "https://cloud.google.com/blog/products/containers-kubernetes/ai-training-and-kv-cache-inference-on-gke-with-managed-lustre/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-04T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/containers__kubernetes.max-2500x2500.jpg"
     },
     {
       "id": "901e9a09204a",
