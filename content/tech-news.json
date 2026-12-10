@@ -1,6 +1,105 @@
 {
-  "generatedAt": "2026-12-08T21:39:28.569Z",
+  "generatedAt": "2026-12-10T00:29:04.558Z",
   "items": [
+    {
+      "id": "14fd495f21ac",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-09T22:30:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+    },
+    {
+      "id": "635cc92de2e9",
+      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
+      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T20:27:24.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png"
+    },
+    {
+      "id": "44846521f1a0",
+      "title": "Creative coding from algoraves to quantum computing",
+      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-09T18:29:37.000Z",
+      "imageUrl": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
+    },
+    {
+      "id": "756019390af2",
+      "title": "We’re co-designing an AI research assistant for policymakers.",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "c22c1135cda3",
+      "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
+      "url": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Troubleshoot_and_optimize_your_Bigtable_wi.max-1000x1000.jpg"
+    },
+    {
+      "id": "10590dbe61ff",
+      "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
+      "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_graphic.max-1000x1000.jpg"
+    },
+    {
+      "id": "7bda6312b38a",
+      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png"
+    },
+    {
+      "id": "b7804f40c809",
+      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png"
+    },
+    {
+      "id": "32e2a65cb58d",
+      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
+      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-09T11:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
+    },
+    {
+      "id": "323aadbc3449",
+      "title": "React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "source": "React Native",
+      "category": "mobile",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "imageUrl": "https://reactnative.dev/blog/assets/0.89-scrollview-insets.png"
+    },
+    {
+      "id": "59e9b3c89e0f",
+      "title": "Inside ModelGraphAgent: your agent as a graph",
+      "url": "https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent",
+      "source": "Spring Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "imageUrl": "https://static.spring.io/blog/ebottard/20261209/control-vs-autonomy.svg"
+    },
     {
       "id": "76cc91978765",
       "title": "Secure your repository in two minutes with gh secure",
@@ -9,15 +108,6 @@
       "category": "tools",
       "publishedAt": "2026-12-08T20:06:26.000Z",
       "imageUrl": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png"
-    },
-    {
-      "id": "764965d0975f",
-      "title": "Making sites using Cloudflare easier to find",
-      "url": "https://blog.cloudflare.com/ai-discovery/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-08T19:06:08.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BARZNR2915GD421HBAZJQ5.png"
     },
     {
       "id": "7d7079a0abaf",
@@ -36,42 +126,6 @@
       "category": "ai",
       "publishedAt": "2026-12-08T17:00:00.000Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "04cd69e36341",
-      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
-      "url": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "a462191a70e7",
-      "title": "Building Twist, a multimodal content understanding platform",
-      "url": "https://cloud.google.com/blog/products/media-entertainment/building-twist-multi-modal-video-understanding-at-scale/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Hero.max-600x600.png"
-    },
-    {
-      "id": "bbc5a5529dd5",
-      "title": "Building a bug-fixing agent that proves its patches and gets better as it learns",
-      "url": "https://cloud.google.com/blog/topics/systems/bugfixagent-uses-gemini-to-automate-patch-remediation-at-scale/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_fuygsDD.max-1000x1000.png"
-    },
-    {
-      "id": "f05dfe88f55b",
-      "title": "Developer's guide to Nano Banana 3",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/devs-guide-to-nano-banana-3/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Developers_guide_hero__Nano_Banana_3_1920108.max-600x600.png"
     },
     {
       "id": "93f6f2504587",
@@ -101,15 +155,6 @@
       "imageUrl": "https://static.spring.io/blog/sdeleuze/20261109/spring-compose-html.png"
     },
     {
-      "id": "84c676fec84a",
-      "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-07T18:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp"
-    },
-    {
       "id": "03be0a6d77e4",
       "title": "How to use Docker Sandboxes with Zed and Claude Code",
       "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
@@ -126,15 +171,6 @@
       "category": "tools",
       "publishedAt": "2026-12-07T17:01:02.000Z",
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png"
-    },
-    {
-      "id": "2f9ccdae5d65",
-      "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
-      "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-07T16:54:29.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
     },
     {
       "id": "b009524e7370",
@@ -155,65 +191,135 @@
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Kotlin-Long-Term-Security-Support.png"
     },
     {
-      "id": "81b772761ea6",
-      "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
-      "url": "https://blog.cloudflare.com/project-quantum-leap/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-03T12:13:29.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png"
+      "id": "f1dddd76a484",
+      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+      "source": "Node.js Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-09T23:46:58.000Z",
+      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.3.0%20(Alpha)"
     },
     {
-      "id": "0bc637d93d75",
-      "title": "How do you build securely when AI is writing more of the code?",
-      "url": "https://blog.github.com/security/application-security/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-02T18:30:34.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/how-do-you-build-securely-when-ai-is-writing-more-of-the-code/image-1.png"
-    },
-    {
-      "id": "8e74481877e0",
-      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "source": "Azure",
-      "category": "cloud",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg"
-    },
-    {
-      "id": "e23951d3f971",
-      "title": "Varlock is joining Cloudflare",
-      "url": "https://blog.cloudflare.com/varlock-joins-cloudflare/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-02T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8T07BZPAN1QPARWKWTG1TWB.png"
-    },
-    {
-      "id": "1d5b78fdcef8",
-      "title": "Amazon Connect Customer supports information extraction for customer emails",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/connect-email-extraction/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-08T20:15:00.000Z"
-    },
-    {
-      "id": "7f54199f24ce",
-      "title": "SPECTER3: Embeddings for scientific search and patent retrieval",
-      "url": "https://huggingface.co/blog/allenai/specter3",
+      "id": "4fd2cc89ad01",
+      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
+      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
       "source": "Hugging Face",
       "category": "ai",
-      "publishedAt": "2026-12-08T20:06:21.000Z",
-      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/UVYoZDibbfOsHTn8i1wGv.png"
+      "publishedAt": "2026-12-09T19:14:53.000Z",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
     },
     {
-      "id": "4c8a110f47d8",
-      "title": "Amazon RDS for MySQL announces Amazon RDS Extended Support minor versions 5.7.44-rds.20261202 and 8.0.46-rds.20261202",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-mysql-extended-support-minor-5744-8046-rds/",
+      "id": "d4e3cfd8d8e3",
+      "title": "You can now talk with AWS Quick (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
       "source": "AWS",
       "category": "cloud",
-      "publishedAt": "2026-12-08T17:00:00.000Z"
+      "publishedAt": "2026-12-09T18:44:00.000Z"
+    },
+    {
+      "id": "1fb65c259e4d",
+      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T18:06:00.000Z"
+    },
+    {
+      "id": "550e879ddd76",
+      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
+      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "e97d2670864d",
+      "title": "12 years of the GitHub Security Bug Bounty program",
+      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-09T17:01:50.000Z",
+      "imageUrl": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png"
+    },
+    {
+      "id": "2c6d485e011a",
+      "title": "AWS Transform now validates modernized .NET applications (Preview)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-09T17:00:00.000Z"
+    },
+    {
+      "id": "856087baace5",
+      "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-09T16:00:03.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/swift-export-beta-blog-social-share-2560x1440-1-1.png"
+    },
+    {
+      "id": "6af2c61f202b",
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-09T15:05:36.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
+    },
+    {
+      "id": "782359039385",
+      "title": "Node.js 26.15.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v26.15.0",
+      "source": "Node.js Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-09T08:57:36.000Z",
+      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.0%20(LTS)"
+    },
+    {
+      "id": "5843f2a8b31d",
+      "title": "Node.js 24.24.0 (LTS)",
+      "url": "https://nodejs.org/en/blog/release/v24.24.0",
+      "source": "Node.js Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-09T08:57:26.000Z",
+      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2024.24.0%20(LTS)"
+    },
+    {
+      "id": "eae650c5b508",
+      "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
+      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp"
+    },
+    {
+      "id": "97baa3df57c9",
+      "title": "Opinionated Build Guidance for Large Projects",
+      "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_176_Opinionated_Build_Guidance_for_Large_Projects_02_63ea297b64_23TU4i.webp"
+    },
+    {
+      "id": "2a743be68a4d",
+      "title": "Spring Tools 5.5.0 released",
+      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-09T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "da65197b3cc3",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "source": "Kubernetes Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
       "id": "2023bad9f424",
@@ -234,15 +340,6 @@
       "imageUrl": "https://developer.android.com/static/blog/assets/ABL_172_ML_Kit_Decision_API_b0f8041067_Z1BqLKF.webp"
     },
     {
-      "id": "fefa7d5fa48c",
-      "title": "This Week in Spring - December 8th, 2026",
-      "url": "https://spring.io/blog/2026/12/08/this-week-in-spring-december-8th-2026",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
       "id": "1285a9466831",
       "title": "Why git blame is not enough to trace a production bug",
       "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
@@ -260,51 +357,6 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
     },
     {
-      "id": "d34b902f319b",
-      "title": "How Porter cut user-perceived ANRs by 56% and memory use by 35% with ProfilingManager",
-      "url": "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-07T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_159_Case_Study_Porter_uses_Profiling_Manager_Cover_01_9f0bb59a7b_ZaDLsa.webp"
-    },
-    {
-      "id": "1b5e282256d9",
-      "title": "Docker and the move to post-quantum cryptography",
-      "url": "https://www.docker.com/blog/docker-and-the-move-to-post-quantum-cryptography/",
-      "source": "Docker Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-04T18:07:50.000Z",
-      "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
-    },
-    {
-      "id": "901e9a09204a",
-      "title": "Strings in text-overflow: A Win for Truncated Text!",
-      "url": "https://css-tricks.com/css-text-overflow-strings/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-04T14:58:11.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2018/04/ellipses-brackets.jpg"
-    },
-    {
-      "id": "983acf62ebd0",
-      "title": "The first beta of Android 18",
-      "url": "https://developer.android.com/blog/posts/the-first-beta-of-android-18",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-04T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_178_The_First_Beta_of_Android_18_DESIGN_Header_and_metadata_6c20f654c2_Z2aoDQH.webp"
-    },
-    {
-      "id": "b5d2453e8633",
-      "title": "Wednesday, December 9, 2026 Security Releases",
-      "url": "https://nodejs.org/en/blog/vulnerability/december-2026-security-releases",
-      "source": "Node.js Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-02T12:00:00.000Z",
-      "imageUrl": "https://nodejs.org/en/next-data/og/vulnerability/Node.js%20%E2%80%94%20Wednesday,%20December%209,%202026%20Security%20Releases"
-    },
-    {
       "id": "60f2d6dce4a9",
       "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
       "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
@@ -314,15 +366,6 @@
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg"
     },
     {
-      "id": "73404383dced",
-      "title": "A Little Magic In December’s Hustle (2026 Wallpapers Edition)",
-      "url": "https://smashingmagazine.com/2026/11/desktop-wallpaper-calendars-december-2026/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-11-30T10:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/desktop-wallpaper-calendars-december-2026/dec-26-home-sweet-gingerbread-home-preview.png"
-    },
-    {
       "id": "04d4cd316e30",
       "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
       "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
@@ -330,24 +373,6 @@
       "category": "frontend",
       "publishedAt": "2026-12-01T10:00:00.000Z",
       "imageUrl": "https://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
-    },
-    {
-      "id": "d7b365b15707",
-      "title": "Node.js 24.23.0 (LTS)",
-      "url": "https://nodejs.org/en/blog/release/v24.23.0",
-      "source": "Node.js Blog",
-      "category": "backend",
-      "publishedAt": "2026-11-30T23:08:34.000Z",
-      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2024.23.0%20(LTS)"
-    },
-    {
-      "id": "a2982748e33d",
-      "title": "Node.js 26.14.0 (LTS)",
-      "url": "https://nodejs.org/en/blog/release/v26.14.0",
-      "source": "Node.js Blog",
-      "category": "backend",
-      "publishedAt": "2026-11-30T23:08:18.000Z",
-      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.14.0%20(LTS)"
     },
     {
       "id": "56afbc202092",
@@ -386,15 +411,6 @@
       "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
     },
     {
-      "id": "72fd99be9787",
-      "title": "Scheduling the removal of the kube-proxy IPVS backend",
-      "url": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/",
-      "source": "Kubernetes Blog",
-      "category": "backend",
-      "publishedAt": "2026-11-16T18:35:00.000Z",
-      "imageUrl": "https://kubernetes.io/blog/2026/11/16/ipvs-removal/ipvs-vs-nftables.svg"
-    },
-    {
       "id": "427a44748fe9",
       "title": "Enabling the parallel frontend on nightly",
       "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
@@ -411,24 +427,6 @@
       "category": "languages",
       "publishedAt": "2026-11-12T00:00:00.000Z",
       "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
-    },
-    {
-      "id": "3b4cedcfd49e",
-      "title": "Go Turns 17",
-      "url": "https://go.dev/blog/17years",
-      "source": "Go Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-10T00:00:00.000Z",
-      "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
-    },
-    {
-      "id": "aed4d9c60c01",
-      "title": "A new Go API for JSON",
-      "url": "https://go.dev/blog/jsonv2",
-      "source": "Go Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-04T00:00:00.000Z",
-      "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
     }
   ]
 }
