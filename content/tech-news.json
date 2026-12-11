@@ -1,23 +1,104 @@
 {
-  "generatedAt": "2026-12-10T00:29:04.558Z",
+  "generatedAt": "2026-12-11T02:58:21.714Z",
   "items": [
     {
-      "id": "14fd495f21ac",
-      "title": "Try your Google AI Ultra plan in eligible coding agents",
-      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/",
+      "id": "a89af57cf2dd",
+      "title": "New updates to SynthID Detector",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
       "source": "Google AI Blog",
       "category": "ai",
-      "publishedAt": "2026-12-09T22:30:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/google-ai-ultra-3p-hero-2784x15.max-600x600.format-webp_EbHudC1.webp"
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
     },
     {
-      "id": "635cc92de2e9",
-      "title": "Open-sourcing the new security-audit skill: Built from the bugs we found and the ones we missed",
-      "url": "https://blog.cloudflare.com/new-security-audit-skill/",
+      "id": "42d3eac7fee0",
+      "title": "Playground is expanding to more countries and languages around the world.",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "bc75fa071059",
+      "title": "Search Live adds new visual responses for your voice conversations.",
+      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "f7b6cbc89171",
+      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
+      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cortex_7.1_blog_image.max-600x600.jpg"
+    },
+    {
+      "id": "8e462be949fe",
+      "title": "Build and query Looker from Antigravity",
+      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Looker_Plugin_in_Antigravity_Marketpla.max-1000x1000.png"
+    },
+    {
+      "id": "49ee4bdd34c7",
+      "title": "What we learned from scaling Git to 40 million repos in 3 months",
+      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
       "source": "Cloudflare Blog",
       "category": "cloud",
-      "publishedAt": "2026-12-09T20:27:24.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E1GHQPFS2YHCMV16098QJY.png"
+      "publishedAt": "2026-12-10T14:02:57.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png"
+    },
+    {
+      "id": "63e9e8b4aa4e",
+      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
+      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BK9H1XS7D0JPHFYMCA8ECB.png"
+    },
+    {
+      "id": "ead312572e26",
+      "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
+      "source": "Kotlin Blog",
+      "category": "mobile",
+      "publishedAt": "2026-12-10T11:25:05.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Ev-ZyXGEFl9U32WKj50569qMWYkSXF3Hcnnla5HwWiY.webp"
+    },
+    {
+      "id": "b853306c1109",
+      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
+      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T10:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png"
+    },
+    {
+      "id": "474adca662cd",
+      "title": "GitHub availability report: November 2026",
+      "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-10T01:36:41.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/github-availability-report-november-2026/0-nov9-actions-workflow-runs-failing.png"
+    },
+    {
+      "id": "c4d58e0848d0",
+      "title": "Scaling React Native Binary Downloads with a Maven Proxy",
+      "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+      "source": "React Native",
+      "category": "mobile",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "imageUrl": "https://reactnative.dev/blog/assets/maven-proxy-npm-downloads.svg"
     },
     {
       "id": "44846521f1a0",
@@ -27,51 +108,6 @@
       "category": "tools",
       "publishedAt": "2026-12-09T18:29:37.000Z",
       "imageUrl": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
-    },
-    {
-      "id": "756019390af2",
-      "title": "We’re co-designing an AI research assistant for policymakers.",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/policy-compass-south-africa-ai-research/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/01_Body_Photo_-_Policy_Compass_.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "c22c1135cda3",
-      "title": "Deep dive Into Bigtable traffic: Troubleshoot latency and optimize queries",
-      "url": "https://cloud.google.com/blog/products/databases/understanding-your-bigtable-traffic-with-bigtable-access-patterns/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Troubleshoot_and_optimize_your_Bigtable_wi.max-1000x1000.jpg"
-    },
-    {
-      "id": "10590dbe61ff",
-      "title": "Synchronizing Data between Delta Lake and Borderless Lakehouse using Cloud Dataflow",
-      "url": "https://cloud.google.com/blog/products/data-analytics/continuous-change-data-synchronization-for-delta-lake/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_graphic.max-1000x1000.jpg"
-    },
-    {
-      "id": "7bda6312b38a",
-      "title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
-      "url": "https://blog.cloudflare.com/consent-aware-rum-zaraz/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M992HZDMQKWFN9QSZVT937GV.png"
-    },
-    {
-      "id": "b7804f40c809",
-      "title": "Why Cloudflare supports Freedom House's Freedom on the Net",
-      "url": "https://blog.cloudflare.com/freedom-on-the-net/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M8VY9D9THPBAVY8NPF4J5SX9.png"
     },
     {
       "id": "32e2a65cb58d",
@@ -92,24 +128,6 @@
       "imageUrl": "https://reactnative.dev/blog/assets/0.89-scrollview-insets.png"
     },
     {
-      "id": "59e9b3c89e0f",
-      "title": "Inside ModelGraphAgent: your agent as a graph",
-      "url": "https://spring.io/blog/2026/12/09/spring-ai-modelgraphagent",
-      "source": "Spring Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "imageUrl": "https://static.spring.io/blog/ebottard/20261209/control-vs-autonomy.svg"
-    },
-    {
-      "id": "76cc91978765",
-      "title": "Secure your repository in two minutes with gh secure",
-      "url": "https://blog.github.com/security/secure-your-repository-in-two-minutes-gh-secure/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-08T20:06:26.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/secure-your-repository-in-two-minutes-gh-secure/image-gh-secure-features.png"
-    },
-    {
       "id": "7d7079a0abaf",
       "title": "Hello Developer: December 2026",
       "url": "https://developer.apple.com/news/?id=z7a901rb",
@@ -117,15 +135,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-08T17:00:55.000Z",
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
-    },
-    {
-      "id": "5356b7cf09b6",
-      "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
-      "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-08T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
     },
     {
       "id": "93f6f2504587",
@@ -144,15 +153,6 @@
       "category": "ai",
       "publishedAt": "2026-12-08T10:00:00.000Z",
       "imageUrl": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png"
-    },
-    {
-      "id": "893b74298f9d",
-      "title": "Fullstack rendering with Spring and Compose HTML",
-      "url": "https://spring.io/blog/2026/12/08/fullstack-rendering-with-spring-and-compose-html",
-      "source": "Spring Blog",
-      "category": "frontend",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "imageUrl": "https://static.spring.io/blog/sdeleuze/20261109/spring-compose-html.png"
     },
     {
       "id": "03be0a6d77e4",
@@ -191,6 +191,93 @@
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Kotlin-Long-Term-Security-Support.png"
     },
     {
+      "id": "8c1be17c4ba0",
+      "title": "Update on the May 2026 GitHub security incident",
+      "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-10T22:01:44.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png"
+    },
+    {
+      "id": "7f51a65963c5",
+      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T21:22:00.000Z"
+    },
+    {
+      "id": "4acf0142a31b",
+      "title": "AWS Quick is now available in the South America (São Paulo) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T19:57:00.000Z"
+    },
+    {
+      "id": "455aafd81377",
+      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T19:52:00.000Z"
+    },
+    {
+      "id": "d144f5d457de",
+      "title": "The Open Data Behind Nemotron Models",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
+      "source": "Hugging Face",
+      "category": "ai",
+      "publishedAt": "2026-12-10T19:15:09.000Z",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
+    },
+    {
+      "id": "dd4efcdd03b1",
+      "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
+      "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
+      "source": "Stack Overflow Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-10T18:00:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/3b1db7b6de61b54b6e80d87d1b72e64279cf8ed6-1280x672.jpg?w=1200&h=630&auto=format"
+    },
+    {
+      "id": "cf110853a2fa",
+      "title": "Training the next Olmo with Google Cloud TPUs",
+      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
+      "source": "Hugging Face",
+      "category": "cloud",
+      "publishedAt": "2026-12-10T15:05:52.000Z",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
+    },
+    {
+      "id": "46157447df72",
+      "title": "Astro 7.5",
+      "url": "https://astro.build/blog/astro-750/",
+      "source": "Astro Blog",
+      "category": "frontend",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "imageUrl": "https://astro.build/_astro/og-astro-7.5.XoZ-kCEp.png"
+    },
+    {
+      "id": "964d1fe674eb",
+      "title": "Start building audio experiences for intelligent eyewear today",
+      "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp"
+    },
+    {
+      "id": "65dae2b6450c",
+      "title": "Managed Certificates with Spring Vault",
+      "url": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-10T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
       "id": "f1dddd76a484",
       "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
       "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
@@ -200,57 +287,6 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.3.0%20(Alpha)"
     },
     {
-      "id": "4fd2cc89ad01",
-      "title": "What You Can Build in 24 Hours with Small Language Models on a Lenovo ThinkStation PGX (NVIDIA GB10)",
-      "url": "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx",
-      "source": "Hugging Face",
-      "category": "ai",
-      "publishedAt": "2026-12-09T19:14:53.000Z",
-      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6a725daa5ca641a21ab61956/xwsPBv6EmWbRSZIAiZMyB.png"
-    },
-    {
-      "id": "d4e3cfd8d8e3",
-      "title": "You can now talk with AWS Quick (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-talk-preview/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T18:44:00.000Z"
-    },
-    {
-      "id": "1fb65c259e4d",
-      "title": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T18:06:00.000Z"
-    },
-    {
-      "id": "550e879ddd76",
-      "title": "OpenAI and Moonshot partner to introduce earlier interventions to help prevent violence-related harm",
-      "url": "https://openai.com/index/violence-interventions-in-chatgpt",
-      "source": "OpenAI",
-      "category": "ai",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6DVsyPAAqIbAIekonBYrY7/c3feed6f527e0580b14a9b3c8061d0b7/violence-interventions-in-chatgpt-social.png?w=1600&amp;h=900&amp;fit=fill"
-    },
-    {
-      "id": "e97d2670864d",
-      "title": "12 years of the GitHub Security Bug Bounty program",
-      "url": "https://blog.github.com/security/2026-12-10-12-years-of-the-github-security-bug-bounty-program/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-09T17:01:50.000Z",
-      "imageUrl": "https://blog.github.com/wp-content/uploads/2021/06/GitHub-Bug-Bounty_for-social.png"
-    },
-    {
-      "id": "2c6d485e011a",
-      "title": "AWS Transform now validates modernized .NET applications (Preview)",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/atx-dotnet-validation",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-09T17:00:00.000Z"
-    },
-    {
       "id": "856087baace5",
       "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
       "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
@@ -258,15 +294,6 @@
       "category": "languages",
       "publishedAt": "2026-12-09T16:00:03.000Z",
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/swift-export-beta-blog-social-share-2560x1440-1-1.png"
-    },
-    {
-      "id": "6af2c61f202b",
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-09T15:05:36.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
     },
     {
       "id": "782359039385",
@@ -322,39 +349,12 @@
       "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
-      "id": "2023bad9f424",
-      "title": "What’s !important Newsletter #23",
-      "url": "https://css-tricks.com/newsletter/whats-important-23/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-08T14:45:43.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/native-1200x600@2x-css-tricks-2-1024x512.png"
-    },
-    {
-      "id": "26e087495f96",
-      "title": "Fast, trusted calibrated on-device decisions with the new ML Kit Decisions API",
-      "url": "https://developer.android.com/blog/posts/fast-calibrated-on-device-decisions-ml-kit-decisions-api",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-08T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_172_ML_Kit_Decision_API_b0f8041067_Z1BqLKF.webp"
-    },
-    {
       "id": "1285a9466831",
       "title": "Why git blame is not enough to trace a production bug",
       "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
       "source": "Stack Overflow Blog",
       "category": "tools",
       "publishedAt": "2026-12-07T21:39:08.000Z"
-    },
-    {
-      "id": "1a9524341539",
-      "title": "Let’s Create random() CSS Shapes",
-      "url": "https://css-tricks.com/random-css-shapes/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-07T15:08:32.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/blue-gradient-wavy-edge.png"
     },
     {
       "id": "60f2d6dce4a9",
@@ -384,15 +384,6 @@
       "imageUrl": "https://astro.build/_astro/og.DO42NQOe.webp"
     },
     {
-      "id": "1b2f4b2dbaa6",
-      "title": "Announcing Rust 1.100.1",
-      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
-    },
-    {
       "id": "6b91d491134f",
       "title": "The momentum across the global Angular ecosystem never slows down!",
       "url": "https://blog.angular.dev/the-momentum-across-the-global-angular-ecosystem-never-slows-down-7d69d0d07a69?source=rss----447683c3d9a3---4",
@@ -402,13 +393,13 @@
       "imageUrl": "https://cdn-images-1.medium.com/max/960/1*2rxzF9rTeE6qXDF32Rownw.png"
     },
     {
-      "id": "dddbbe9eaa15",
-      "title": "What's New in SwiftPM - Nov 2026",
-      "url": "https://forums.swift.org/t/whats-new-in-swiftpm-nov-2026/90908",
-      "source": "Swift Forums",
-      "category": "mobile",
-      "publishedAt": "2026-11-19T19:09:24.000Z",
-      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
+      "id": "1b2f4b2dbaa6",
+      "title": "Announcing Rust 1.100.1",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "source": "Rust Blog",
+      "category": "languages",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
     },
     {
       "id": "427a44748fe9",
@@ -420,13 +411,22 @@
       "imageUrl": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/nalgebra-0.33.png"
     },
     {
-      "id": "b8c82d5c01fe",
-      "title": "Announcing Rust 1.100.0",
-      "url": "https://blog.rust-lang.org/2026/11/12/Rust-1.100.0/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-12T00:00:00.000Z",
-      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
+      "id": "dddbbe9eaa15",
+      "title": "What's New in SwiftPM - Nov 2026",
+      "url": "https://forums.swift.org/t/whats-new-in-swiftpm-nov-2026/90908",
+      "source": "Swift Forums",
+      "category": "mobile",
+      "publishedAt": "2026-11-19T19:09:24.000Z",
+      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
+    },
+    {
+      "id": "67b8c97dc4a8",
+      "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture ⚡",
+      "url": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
+      "source": "Angular Blog",
+      "category": "frontend",
+      "publishedAt": "2026-11-06T15:01:04.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*SyiJrP7RFTeoCV7C3mXyKQ.png"
     }
   ]
 }
