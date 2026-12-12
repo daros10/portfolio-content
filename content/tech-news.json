@@ -1,6 +1,87 @@
 {
-  "generatedAt": "2026-12-11T02:58:21.714Z",
+  "generatedAt": "2026-12-12T02:58:31.609Z",
   "items": [
+    {
+      "id": "ffc79f9328d2",
+      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
+      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-11T21:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-co.max-600x600.jpg"
+    },
+    {
+      "id": "786cc413259c",
+      "title": "Practical steps to harden your cloud against machine-speed account takeover",
+      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T18:20:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Practical_steps_to_harden_your_cloud_against.max-600x600.jpg"
+    },
+    {
+      "id": "947d6f92b604",
+      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
+      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "ai",
+      "publishedAt": "2026-12-11T17:01:03.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png"
+    },
+    {
+      "id": "6d7526357c23",
+      "title": "What’s new with Google Cloud",
+      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_google_cloud_pill_muted_2436x1200.max-600x600.png"
+    },
+    {
+      "id": "0ac61fc5b77c",
+      "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+      "url": "https://blog.cloudflare.com/pq-your-domain/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T15:59:41.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png"
+    },
+    {
+      "id": "9dadb4b994bc",
+      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+      "source": "Angular Blog",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T15:01:06.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
+    },
+    {
+      "id": "dd771960aa9c",
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "source": "DeepMind",
+      "category": "ai",
+      "publishedAt": "2026-12-11T14:59:34.000Z",
+      "imageUrl": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
+    },
+    {
+      "id": "e524b05c97ae",
+      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+      "source": "Cloudflare Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-11T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png"
+    },
+    {
+      "id": "bf519799a2a7",
+      "title": "The Secret Of Tomorrow: Moving Beyond Flat Design To Interactive Experiences",
+      "url": "https://smashingmagazine.com/2026/12/moving-beyond-flat-design-interactive-experiences/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/1-liquid-glass-announcement.png"
+    },
     {
       "id": "a89af57cf2dd",
       "title": "New updates to SynthID Detector",
@@ -29,24 +110,6 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
     },
     {
-      "id": "f7b6cbc89171",
-      "title": "What's new with Cortex Framework: Build Gemini agents faster with ERP, CRM and edge data",
-      "url": "https://cloud.google.com/blog/products/data-analytics/whats-new-with-cortex-framework-ground-gemini-agents-faster/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cortex_7.1_blog_image.max-600x600.jpg"
-    },
-    {
-      "id": "8e462be949fe",
-      "title": "Build and query Looker from Antigravity",
-      "url": "https://cloud.google.com/blog/products/business-intelligence/build-and-query-looker-from-antigravity-with-new-plugin/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Looker_Plugin_in_Antigravity_Marketpla.max-1000x1000.png"
-    },
-    {
       "id": "49ee4bdd34c7",
       "title": "What we learned from scaling Git to 40 million repos in 3 months",
       "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
@@ -56,13 +119,13 @@
       "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png"
     },
     {
-      "id": "63e9e8b4aa4e",
-      "title": "Introducing Cloud Workload Security: A policy check before cloud changes",
-      "url": "https://blog.cloudflare.com/introducing-cloud-workload-security/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9BK9H1XS7D0JPHFYMCA8ECB.png"
+      "id": "309d0c9ecfc1",
+      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
+      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
+      "source": "DeepMind",
+      "category": "ai",
+      "publishedAt": "2026-12-10T13:59:25.000Z",
+      "imageUrl": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
     },
     {
       "id": "ead312572e26",
@@ -72,15 +135,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-10T11:25:05.000Z",
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Ev-ZyXGEFl9U32WKj50569qMWYkSXF3Hcnnla5HwWiY.webp"
-    },
-    {
-      "id": "b853306c1109",
-      "title": "Cloudflare’s forced withdrawal of 1.1.1.1 from Belgium",
-      "url": "https://blog.cloudflare.com/1111-withdrawal-from-belgium/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T10:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9E8ZCXZ0MWQ85DAKYE14RSP.png"
     },
     {
       "id": "474adca662cd",
@@ -108,6 +162,15 @@
       "category": "tools",
       "publishedAt": "2026-12-09T18:29:37.000Z",
       "imageUrl": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
+    },
+    {
+      "id": "f4bb15de2c0c",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source": "Azure",
+      "category": "ai",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp"
     },
     {
       "id": "32e2a65cb58d",
@@ -146,24 +209,6 @@
       "imageUrl": "https://www.docker.com/app/uploads/2026/12/image1.png"
     },
     {
-      "id": "bb2be3c32438",
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "source": "Smashing Magazine",
-      "category": "ai",
-      "publishedAt": "2026-12-08T10:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png"
-    },
-    {
-      "id": "03be0a6d77e4",
-      "title": "How to use Docker Sandboxes with Zed and Claude Code",
-      "url": "https://www.docker.com/blog/docker-sandboxes-claude-code-in-zed/",
-      "source": "Docker Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-07T17:09:52.000Z",
-      "imageUrl": "https://www.docker.com/app/uploads/2026/12/image1-1.png"
-    },
-    {
       "id": "2543b91ef09c",
       "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
       "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
@@ -173,22 +218,47 @@
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png"
     },
     {
-      "id": "b009524e7370",
-      "title": "Announcing TypeScript 7.1 RC",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-      "source": "TypeScript DevBlog",
-      "category": "languages",
-      "publishedAt": "2026-12-04T18:47:44.000Z",
-      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
+      "id": "2738299ee870",
+      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T16:56:00.000Z"
     },
     {
-      "id": "eb253928e4b6",
-      "title": "Kotlin Ecosystem Security Digest #1",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-04T08:31:16.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Kotlin-Long-Term-Security-Support.png"
+      "id": "8976ba4841b8",
+      "title": "Dispatches from O'Reilly: The interfaces are arriving",
+      "url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-11T16:26:38.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/f67d094b96bec257c2011a99f351211c369ba0b2-12000x6300.jpg?w=1200&h=630&auto=format"
+    },
+    {
+      "id": "13c3fafa574c",
+      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-11T15:58:00.000Z"
+    },
+    {
+      "id": "6a3293dbde2b",
+      "title": "Styling <audio> and <video> with CSS",
+      "url": "https://css-tricks.com/styling-audio-video-css/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T14:41:32.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png"
+    },
+    {
+      "id": "355d2245a891",
+      "title": "Turning watts into tokens without melting the rack",
+      "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-11T08:40:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
       "id": "8c1be17c4ba0",
@@ -200,55 +270,13 @@
       "imageUrl": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png"
     },
     {
-      "id": "7f51a65963c5",
-      "title": "Amazon OpenSearch Service supports intelligent ingestion of structured data from Amazon S3",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-opensearch-intelligent-ingestion-domain-structured-data-s3",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T21:22:00.000Z"
-    },
-    {
-      "id": "4acf0142a31b",
-      "title": "AWS Quick is now available in the South America (São Paulo) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-available-in-south-america-sao-paulo-region/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T19:57:00.000Z"
-    },
-    {
-      "id": "455aafd81377",
-      "title": "AWS Quick is now available in the Asia Pacific (Mumbai) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-asia-pacific-mumbai-region/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T19:52:00.000Z"
-    },
-    {
-      "id": "d144f5d457de",
-      "title": "The Open Data Behind Nemotron Models",
-      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models",
-      "source": "Hugging Face",
-      "category": "ai",
-      "publishedAt": "2026-12-10T19:15:09.000Z",
-      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/68d2fec8856b85d927e44d32/bYDLlZ7wNENkPPLdi-NfX.png"
-    },
-    {
-      "id": "dd4efcdd03b1",
-      "title": "No Dumb Questions: What is local AI? Isn't ChatGPT already on my laptop?",
-      "url": "https://stackoverflow.blog/2026/12/10/no-dumb-questions-local-ai/",
-      "source": "Stack Overflow Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-10T18:00:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/3b1db7b6de61b54b6e80d87d1b72e64279cf8ed6-1280x672.jpg?w=1200&h=630&auto=format"
-    },
-    {
-      "id": "cf110853a2fa",
-      "title": "Training the next Olmo with Google Cloud TPUs",
-      "url": "https://huggingface.co/blog/allenai/google-cloud-neurips",
-      "source": "Hugging Face",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T15:05:52.000Z",
-      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/638e39b249de7ae552d977b5/Wk_3rI123oP2lzt2RJjVt.png"
+      "id": "6a0d0cf051f5",
+      "title": "::highlight()",
+      "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-10T15:11:28.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
     },
     {
       "id": "46157447df72",
@@ -294,6 +322,15 @@
       "category": "languages",
       "publishedAt": "2026-12-09T16:00:03.000Z",
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/swift-export-beta-blog-social-share-2560x1440-1-1.png"
+    },
+    {
+      "id": "6af2c61f202b",
+      "title": "7 CSS Features I Use For Writing Concise Code",
+      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-09T15:05:36.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
     },
     {
       "id": "782359039385",
@@ -349,12 +386,40 @@
       "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
-      "id": "1285a9466831",
-      "title": "Why git blame is not enough to trace a production bug",
-      "url": "https://stackoverflow.blog/2026/12/07/why-git-blame-is-not-enough-to-trace-a-production-bug/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-07T21:39:08.000Z"
+      "id": "b009524e7370",
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "source": "TypeScript DevBlog",
+      "category": "languages",
+      "publishedAt": "2026-12-04T18:47:44.000Z",
+      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
+    },
+    {
+      "id": "eb253928e4b6",
+      "title": "Kotlin Ecosystem Security Digest #1",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-04T08:31:16.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Kotlin-Long-Term-Security-Support.png"
+    },
+    {
+      "id": "8e74481877e0",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "source": "Azure",
+      "category": "cloud",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg"
+    },
+    {
+      "id": "4a9de01c0fe1",
+      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
+      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
+      "source": "Kubernetes Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-01T18:00:00.000Z",
+      "imageUrl": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg"
     },
     {
       "id": "60f2d6dce4a9",
@@ -364,69 +429,6 @@
       "category": "tools",
       "publishedAt": "2026-11-30T17:01:05.000Z",
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg"
-    },
-    {
-      "id": "04d4cd316e30",
-      "title": "Building A Personal Cross-Browser Testing Checklist From Hard-Won Mistakes",
-      "url": "https://smashingmagazine.com/2026/12/building-personal-cross-browser-testing-checklist/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-01T10:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/building-personal-cross-browser-testing-checklist/building-personal-cross-browser-testing-checklist.jpg"
-    },
-    {
-      "id": "56afbc202092",
-      "title": "What's new in Astro - November 2026",
-      "url": "https://astro.build/blog/whats-new-november-2026/",
-      "source": "Astro Blog",
-      "category": "frontend",
-      "publishedAt": "2026-11-30T00:00:00.000Z",
-      "imageUrl": "https://astro.build/_astro/og.DO42NQOe.webp"
-    },
-    {
-      "id": "6b91d491134f",
-      "title": "The momentum across the global Angular ecosystem never slows down!",
-      "url": "https://blog.angular.dev/the-momentum-across-the-global-angular-ecosystem-never-slows-down-7d69d0d07a69?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-11-20T05:01:02.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*2rxzF9rTeE6qXDF32Rownw.png"
-    },
-    {
-      "id": "1b2f4b2dbaa6",
-      "title": "Announcing Rust 1.100.1",
-      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
-    },
-    {
-      "id": "427a44748fe9",
-      "title": "Enabling the parallel frontend on nightly",
-      "url": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-16T00:00:00.000Z",
-      "imageUrl": "https://blog.rust-lang.org/2026/11/16/enabling-parallel-frontend-on-nightly/nalgebra-0.33.png"
-    },
-    {
-      "id": "dddbbe9eaa15",
-      "title": "What's New in SwiftPM - Nov 2026",
-      "url": "https://forums.swift.org/t/whats-new-in-swiftpm-nov-2026/90908",
-      "source": "Swift Forums",
-      "category": "mobile",
-      "publishedAt": "2026-11-19T19:09:24.000Z",
-      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
-    },
-    {
-      "id": "67b8c97dc4a8",
-      "title": "Core Vitals Optimization, SSR Deployments, and Signal-First Architecture ⚡",
-      "url": "https://blog.angular.dev/core-vitals-optimization-ssr-deployments-and-signal-first-architecture-be82fd4a8c87?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-11-06T15:01:04.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*SyiJrP7RFTeoCV7C3mXyKQ.png"
     }
   ]
 }
