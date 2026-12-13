@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T02:58:31.609Z",
+  "generatedAt": "2026-12-13T01:42:04.008Z",
   "items": [
     {
       "id": "ffc79f9328d2",
@@ -164,15 +164,6 @@
       "imageUrl": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
     },
     {
-      "id": "f4bb15de2c0c",
-      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "source": "Azure",
-      "category": "ai",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp"
-    },
-    {
       "id": "32e2a65cb58d",
       "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
       "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
@@ -207,6 +198,15 @@
       "category": "tools",
       "publishedAt": "2026-12-08T14:00:00.000Z",
       "imageUrl": "https://www.docker.com/app/uploads/2026/12/image1.png"
+    },
+    {
+      "id": "bb2be3c32438",
+      "title": "How To Make Your Design System Documentation AI-Ready",
+      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
+      "source": "Smashing Magazine",
+      "category": "ai",
+      "publishedAt": "2026-12-08T10:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png"
     },
     {
       "id": "2543b91ef09c",
