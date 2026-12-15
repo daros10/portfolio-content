@@ -1,23 +1,77 @@
 {
-  "generatedAt": "2026-12-14T01:29:41.468Z",
+  "generatedAt": "2026-12-15T07:13:29.205Z",
   "items": [
     {
-      "id": "ffc79f9328d2",
-      "title": "Designing Better Loops: How to Build Reliable Guardrails for Multi-Agent Coding",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/designing-better-loops-how-to-build-reliable-guardrails-for-multi-agent-coding/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-11T21:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/build-reliable-guardrails-for-multi-agent-co.max-600x600.jpg"
+      "id": "02c79296ab74",
+      "title": "Data is a civil liberties issue",
+      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-15T08:40:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
-      "id": "786cc413259c",
-      "title": "Practical steps to harden your cloud against machine-speed account takeover",
-      "url": "https://cloud.google.com/blog/products/identity-security/practical-steps-to-harden-your-cloud-against-machine-speed-account-takeover/",
+      "id": "8392378e243b",
+      "title": "Building for the next era: Updates to Cloudflare’s Privacy Policy and Subscription Agreements",
+      "url": "https://blog.cloudflare.com/terms-and-privacy-policy-update/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T17:16:25.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KZBZND6Z7KGMQ6ZZ4FAYXF.png"
+    },
+    {
+      "id": "a5a959135c7c",
+      "title": "Scale your subscriptions with Group Purchases",
+      "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
+      "source": "Apple Developer",
+      "category": "mobile",
+      "publishedAt": "2026-12-14T17:00:52.000Z",
+      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png"
+    },
+    {
+      "id": "527a810ad3e0",
+      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
+      "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
       "source": "Google Cloud Blog",
       "category": "cloud",
-      "publishedAt": "2026-12-11T18:20:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Practical_steps_to_harden_your_cloud_against.max-600x600.jpg"
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Life_of_a_shuffled_message.max-1000x1000.png"
+    },
+    {
+      "id": "84cbc312d5a7",
+      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
+      "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_j5WJWgR.max-1000x1000.png"
+    },
+    {
+      "id": "84f28a80a284",
+      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_dZUHvIA.max-1000x1000.png"
+    },
+    {
+      "id": "f8fa86859db5",
+      "title": "Programmable Flow Protection is now generally available",
+      "url": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9KRMDEX31ZGY8Q4TSC7V8HR.png"
+    },
+    {
+      "id": "0aa213d8fbc6",
+      "title": "Compose Multiplatform Turns 5: Stories From the Team and the Community",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/compose-multiplatform-turns-5-stories-from-the-team-and-the-community/",
+      "source": "Kotlin Blog",
+      "category": "mobile",
+      "publishedAt": "2026-12-14T13:10:58.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Konstantin.jpeg"
     },
     {
       "id": "947d6f92b604",
@@ -27,15 +81,6 @@
       "category": "ai",
       "publishedAt": "2026-12-11T17:01:03.000Z",
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png"
-    },
-    {
-      "id": "6d7526357c23",
-      "title": "What’s new with Google Cloud",
-      "url": "https://cloud.google.com/blog/topics/inside-google-cloud/whats-new-google-cloud/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-11T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/whats_new_google_cloud_pill_muted_2436x1200.max-600x600.png"
     },
     {
       "id": "0ac61fc5b77c",
@@ -63,15 +108,6 @@
       "category": "ai",
       "publishedAt": "2026-12-11T14:59:34.000Z",
       "imageUrl": "https://lh3.googleusercontent.com/l4xAyNdFqTvf7Gq0-vFFb9rOxZsT83EKtwMwrEHPJZ6lWW6tN64FrGiY75EouIScIGGzc34TLs6oUc65zE5BBb4uKSbocqsRCK16hE8mypUIeQlK2w=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "id": "e524b05c97ae",
-      "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
-      "url": "https://blog.cloudflare.com/open-sourcing-infire/",
-      "source": "Cloudflare Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-11T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png"
     },
     {
       "id": "bf519799a2a7",
@@ -108,15 +144,6 @@
       "category": "ai",
       "publishedAt": "2026-12-10T17:00:00.000Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "49ee4bdd34c7",
-      "title": "What we learned from scaling Git to 40 million repos in 3 months",
-      "url": "https://blog.cloudflare.com/scaling-artifacts-to-40-million-repos/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-10T14:02:57.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9G40R3CVPVX3JY7KCBWCBQR.01M9G40REJA8PAYZ22WVT622KK.png"
     },
     {
       "id": "309d0c9ecfc1",
@@ -164,6 +191,15 @@
       "imageUrl": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
     },
     {
+      "id": "f4bb15de2c0c",
+      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
+      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
+      "source": "Azure",
+      "category": "ai",
+      "publishedAt": "2026-12-09T18:00:00.000Z",
+      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp"
+    },
+    {
       "id": "32e2a65cb58d",
       "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
       "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
@@ -200,30 +236,64 @@
       "imageUrl": "https://www.docker.com/app/uploads/2026/12/image1.png"
     },
     {
-      "id": "bb2be3c32438",
-      "title": "How To Make Your Design System Documentation AI-Ready",
-      "url": "https://smashingmagazine.com/2026/12/how-make-design-system-documentation-ai-ready/",
-      "source": "Smashing Magazine",
-      "category": "ai",
-      "publishedAt": "2026-12-08T10:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/how-make-design-system-documentation-ai-ready/ds-arc.png"
-    },
-    {
-      "id": "2543b91ef09c",
-      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
-      "category": "tools",
-      "publishedAt": "2026-12-07T17:01:02.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png"
-    },
-    {
-      "id": "2738299ee870",
-      "title": "Amazon Aurora DSQL now supports AWS CloudFormation for CDC streams",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-cloudformation-cdc-streams/",
+      "id": "023cd4037dc2",
+      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
       "source": "AWS",
       "category": "cloud",
-      "publishedAt": "2026-12-11T16:56:00.000Z"
+      "publishedAt": "2026-12-14T22:31:00.000Z"
+    },
+    {
+      "id": "6b9c8bbc8108",
+      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T19:00:00.000Z"
+    },
+    {
+      "id": "643fe3a9d6d0",
+      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-14T18:23:00.000Z"
+    },
+    {
+      "id": "31cf78071e7b",
+      "title": "Migrate your current users to a new app with App Replacement",
+      "url": "https://developer.apple.com/news/migrate-users-with-app-replacement",
+      "source": "Apple Developer",
+      "category": "mobile",
+      "publishedAt": "2026-12-14T17:00:24.000Z",
+      "imageUrl": "https://developer.apple.com/news/images/og/apple-developer-og.png"
+    },
+    {
+      "id": "062e9b0c176e",
+      "title": "Kotlin Toolchain 0.15: Kotlin 2.5 and KAR Format Support",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-toolchain-0-15-kotlin-2-5-and-kar-format-support/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-14T16:18:54.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/KT-social-BlogSocialShare-1280x720-1-5.png"
+    },
+    {
+      "id": "acd452acb640",
+      "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
+      "url": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-14T16:04:08.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/751dae65e9dfa3fa920e2e69dd68f6a3b9970f5b-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format"
+    },
+    {
+      "id": "a5e740003f18",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
     },
     {
       "id": "8976ba4841b8",
@@ -235,14 +305,6 @@
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/f67d094b96bec257c2011a99f351211c369ba0b2-12000x6300.jpg?w=1200&h=630&auto=format"
     },
     {
-      "id": "13c3fafa574c",
-      "title": "Amazon RDS for SQL Server and Oracle now support cross-Region automated backups on additional storage volumes",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-additional-storage-volumes-cross-region-automated-backup/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-11T15:58:00.000Z"
-    },
-    {
       "id": "6a3293dbde2b",
       "title": "Styling <audio> and <video> with CSS",
       "url": "https://css-tricks.com/styling-audio-video-css/",
@@ -252,13 +314,22 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png"
     },
     {
-      "id": "355d2245a891",
-      "title": "Turning watts into tokens without melting the rack",
-      "url": "https://stackoverflow.blog/2026/12/11/turning-watts-into-tokens-without-melting-the-rack/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-11T08:40:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+      "id": "f3519cac878c",
+      "title": "Direct3D 12 video encoding ships in Chrome on Windows",
+      "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
+      "source": "Chrome Developers",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "imageUrl": "https://developer.chrome.com/static/blog/d3d12-video-encoding/images/thumbnail.png"
+    },
+    {
+      "id": "1be1ada625a9",
+      "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
+      "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
+      "source": "Chrome Developers",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T08:00:00.000Z",
+      "imageUrl": "https://developer.chrome.com/static/blog/chrome-devtools-agentic-era-2026/images/thumbnail.png"
     },
     {
       "id": "8c1be17c4ba0",
@@ -277,15 +348,6 @@
       "category": "frontend",
       "publishedAt": "2026-12-10T15:11:28.000Z",
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-    },
-    {
-      "id": "46157447df72",
-      "title": "Astro 7.5",
-      "url": "https://astro.build/blog/astro-750/",
-      "source": "Astro Blog",
-      "category": "frontend",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "imageUrl": "https://astro.build/_astro/og-astro-7.5.XoZ-kCEp.png"
     },
     {
       "id": "964d1fe674eb",
@@ -315,24 +377,6 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.3.0%20(Alpha)"
     },
     {
-      "id": "856087baace5",
-      "title": "Swift Export Goes Beta: A Swift API for Your Shared Kotlin Code",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/swift-export-goes-beta/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-09T16:00:03.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/swift-export-beta-blog-social-share-2560x1440-1-1.png"
-    },
-    {
-      "id": "6af2c61f202b",
-      "title": "7 CSS Features I Use For Writing Concise Code",
-      "url": "https://css-tricks.com/7-css-features-for-concise-code/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-09T15:05:36.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2024/07/css-squeeze.png"
-    },
-    {
       "id": "782359039385",
       "title": "Node.js 26.15.0 (LTS)",
       "url": "https://nodejs.org/en/blog/release/v26.15.0",
@@ -349,24 +393,6 @@
       "category": "backend",
       "publishedAt": "2026-12-09T08:57:26.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2024.24.0%20(LTS)"
-    },
-    {
-      "id": "eae650c5b508",
-      "title": "Migrate your Views UI to Jetpack Compose with Android Studio",
-      "url": "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_177_02_6ea1088ef1_Z1X4urb.webp"
-    },
-    {
-      "id": "97baa3df57c9",
-      "title": "Opinionated Build Guidance for Large Projects",
-      "url": "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_176_Opinionated_Build_Guidance_for_Large_Projects_02_63ea297b64_23TU4i.webp"
     },
     {
       "id": "2a743be68a4d",
@@ -386,6 +412,15 @@
       "publishedAt": "2026-12-08T18:00:00.000Z"
     },
     {
+      "id": "2543b91ef09c",
+      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
+      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "tools",
+      "publishedAt": "2026-12-07T17:01:02.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png"
+    },
+    {
       "id": "b009524e7370",
       "title": "Announcing TypeScript 7.1 RC",
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
@@ -393,42 +428,6 @@
       "category": "languages",
       "publishedAt": "2026-12-04T18:47:44.000Z",
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
-    },
-    {
-      "id": "eb253928e4b6",
-      "title": "Kotlin Ecosystem Security Digest #1",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-ecosystem-security-digest-1-copy/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-04T08:31:16.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Kotlin-Long-Term-Security-Support.png"
-    },
-    {
-      "id": "8e74481877e0",
-      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
-      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
-      "source": "Azure",
-      "category": "cloud",
-      "publishedAt": "2026-12-02T17:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg"
-    },
-    {
-      "id": "4a9de01c0fe1",
-      "title": "Beyond CPU Utilization: Using PSI to Diagnose Kubernetes Resource Contention",
-      "url": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/",
-      "source": "Kubernetes Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-01T18:00:00.000Z",
-      "imageUrl": "https://kubernetes.io/blog/2026/12/01/using-psi-to-diagnose-kubernetes-resource-contention/psi-utilization-vs-pressure.svg"
-    },
-    {
-      "id": "60f2d6dce4a9",
-      "title": "How Netflix Turns Low-Fidelity Media into Production-Grade HDR with GlowNet",
-      "url": "https://netflixtechblog.com/how-netflix-turns-low-fidelity-media-into-production-grade-hdr-with-glownet-a13b8b1ae8da?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
-      "category": "tools",
-      "publishedAt": "2026-11-30T17:01:05.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*FtOJVAJTnNud559591WOGA.jpeg"
     }
   ]
 }
