@@ -1,14 +1,86 @@
 {
-  "generatedAt": "2026-12-15T07:13:29.205Z",
+  "generatedAt": "2026-12-16T04:37:09.972Z",
   "items": [
     {
-      "id": "02c79296ab74",
-      "title": "Data is a civil liberties issue",
-      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
-      "source": "Stack Overflow Blog",
+      "id": "bd229a4ee06a",
+      "title": "Isolating, observing and controlling AI agents",
+      "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "ai",
+      "publishedAt": "2026-12-15T18:05:53.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Ch6SRq7YTRXlLZ0Jt3sVuw.png"
+    },
+    {
+      "id": "4810c2a10816",
+      "title": "How Netflix Sees Inside GenAI Requests",
+      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
       "category": "tools",
-      "publishedAt": "2026-12-15T08:40:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+      "publishedAt": "2026-12-15T18:05:43.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*hHcY9pOYDNEkuLuu11gwRw.png"
+    },
+    {
+      "id": "116f61e384ea",
+      "title": "A more helpful creative agent in Google Flow",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "4a027f04eea3",
+      "title": "How Gemini 4 is helping scientists accelerate their research",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-15T17:30:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "0d053c9ee310",
+      "title": "Is your website AI-crawler ready? How to optimize content so bots can read it",
+      "url": "https://cloud.google.com/blog/products/networking/make-your-website-ai-crawler-ready-with-cloud-cdn/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_SPE5L8N.max-1000x1000.png"
+    },
+    {
+      "id": "32bce600cc28",
+      "title": "Introducing source-based NAT rules: Deterministic egress on one managed gateway",
+      "url": "https://cloud.google.com/blog/products/networking/introducing-source-based-nat-rules/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/Cloud_NAT__Public__Private_Hybrid_Architecture.jpg"
+    },
+    {
+      "id": "5ecb76be37d8",
+      "title": "Optimizing token usage with semantic caching",
+      "url": "https://cloud.google.com/blog/products/databases/semantic-caching-with-memorystore-for-valkey-on-google-cloud/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-15T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/1_gA1uAnD.png"
+    },
+    {
+      "id": "66e7b70f0312",
+      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+      "source": "GitHub Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-15T16:00:00.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png"
+    },
+    {
+      "id": "d2e5e381a1ad",
+      "title": "How scientists really use AI, according to new data",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-science-research-december-2026/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-15T15:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_Hero-ais-dark.max-600x600.format-webp.webp"
     },
     {
       "id": "8392378e243b",
@@ -27,33 +99,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-14T17:00:52.000Z",
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png"
-    },
-    {
-      "id": "527a810ad3e0",
-      "title": "Under the hood of Dataflow Streaming: Rebuilding shuffle delivery and state commits",
-      "url": "https://cloud.google.com/blog/products/data-analytics/how-dataflow-streaming-engine-rebuilt-shuffle-and-state-commits/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_-_Life_of_a_shuffled_message.max-1000x1000.png"
-    },
-    {
-      "id": "84cbc312d5a7",
-      "title": "GKE granular NAT: Predictable egress IPs for every namespace, with no proxy fleets",
-      "url": "https://cloud.google.com/blog/products/networking/gke-granular-nat/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/1_j5WJWgR.max-1000x1000.png"
-    },
-    {
-      "id": "84f28a80a284",
-      "title": "How Pyl.Tech automated its project delivery governance with the Gemini agent",
-      "url": "https://cloud.google.com/blog/products/ai-machine-learning/how-pyltech-automated-its-project-delivery-governance-with-the-gemini-agent/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-14T14:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_dZUHvIA.max-1000x1000.png"
     },
     {
       "id": "f8fa86859db5",
@@ -119,51 +164,6 @@
       "imageUrl": "https://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/1-liquid-glass-announcement.png"
     },
     {
-      "id": "a89af57cf2dd",
-      "title": "New updates to SynthID Detector",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Cred.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "42d3eac7fee0",
-      "title": "Playground is expanding to more countries and languages around the world.",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/playground-expansion/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/playgroundbanner.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "bc75fa071059",
-      "title": "Search Live adds new visual responses for your voice conversations.",
-      "url": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-10T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "309d0c9ecfc1",
-      "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
-      "url": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
-      "source": "DeepMind",
-      "category": "ai",
-      "publishedAt": "2026-12-10T13:59:25.000Z",
-      "imageUrl": "https://lh3.googleusercontent.com/LRLxiEEuPLUDi2M9RN3Q4FlHLiiT5Fkopb62MESMICuaWPtGDEUdUjohML21wO36hzHdNdfTA8vxArYGFdCyhapMLVnrc-hiOB4Eu9Xzs0WsHeIdOaE=w528-h297-n-nu-rw-lo"
-    },
-    {
-      "id": "ead312572e26",
-      "title": "Messaging in Microservices: A Beginner’s Guide to Apache Kafka",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/messaging-in-microservices-a-beginner-s-guide-to-apache-kafka/",
-      "source": "Kotlin Blog",
-      "category": "mobile",
-      "publishedAt": "2026-12-10T11:25:05.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Ev-ZyXGEFl9U32WKj50569qMWYkSXF3Hcnnla5HwWiY.webp"
-    },
-    {
       "id": "474adca662cd",
       "title": "GitHub availability report: November 2026",
       "url": "https://blog.github.com/news-insights/company-news/github-availability-report-november-2026/",
@@ -182,24 +182,6 @@
       "imageUrl": "https://reactnative.dev/blog/assets/maven-proxy-npm-downloads.svg"
     },
     {
-      "id": "44846521f1a0",
-      "title": "Creative coding from algoraves to quantum computing",
-      "url": "https://blog.github.com/ai-and-ml/generative-ai/podcast-from-algoraves-to-quantum-computing/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-09T18:29:37.000Z",
-      "imageUrl": "https://i.ytimg.com/vi/L9YOFAglB04/hqdefault.jpg"
-    },
-    {
-      "id": "f4bb15de2c0c",
-      "title": "Azure Storage innovations: Built to evolve for AI, cloud-native, and mission-critical applications",
-      "url": "https://azure.microsoft.com/en-us/blog/azure-storage-innovations-built-to-evolve-for-ai-cloud-native-and-mission-critical-applications/",
-      "source": "Azure",
-      "category": "ai",
-      "publishedAt": "2026-12-09T18:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Storage-demands-from-evolving-workloads-1024x576.webp"
-    },
-    {
       "id": "32e2a65cb58d",
       "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
       "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
@@ -209,55 +191,91 @@
       "imageUrl": "https://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
     },
     {
-      "id": "323aadbc3449",
-      "title": "React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default",
-      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
-      "source": "React Native",
-      "category": "mobile",
-      "publishedAt": "2026-12-09T00:00:00.000Z",
-      "imageUrl": "https://reactnative.dev/blog/assets/0.89-scrollview-insets.png"
+      "id": "3ef437a46923",
+      "title": "AWS HealthOmics private workflows now support Requester Pays for Amazon S3 buckets",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-healthomics-s3-requester-pays/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-15T22:56:00.000Z"
     },
     {
-      "id": "7d7079a0abaf",
-      "title": "Hello Developer: December 2026",
-      "url": "https://developer.apple.com/news/?id=z7a901rb",
+      "id": "37fab2cb1a46",
+      "title": "AWS Private CA now supports synchronous issuance and higher request rates",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-synchronous-issuance/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-15T20:00:00.000Z"
+    },
+    {
+      "id": "58587c71e361",
+      "title": "Get ready with the latest beta releases",
+      "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
       "source": "Apple Developer",
       "category": "mobile",
-      "publishedAt": "2026-12-08T17:00:55.000Z",
-      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7B544D74-64D5-4486-9ED6-5FA68B45CB7F/1024.png"
+      "publishedAt": "2026-12-15T18:00:13.000Z",
+      "imageUrl": "https://developer.apple.com/news/images/og/apple-developer-og.png"
     },
     {
-      "id": "93f6f2504587",
-      "title": "How to Use Docker Sandboxes with Aider",
-      "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
-      "source": "Docker Blog",
+      "id": "36c8416f42f8",
+      "title": "frame-sizing",
+      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-15T14:50:05.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+    },
+    {
+      "id": "8ed5142a8144",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+    },
+    {
+      "id": "02c79296ab74",
+      "title": "Data is a civil liberties issue",
+      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
+      "source": "Stack Overflow Blog",
       "category": "tools",
-      "publishedAt": "2026-12-08T14:00:00.000Z",
-      "imageUrl": "https://www.docker.com/app/uploads/2026/12/image1.png"
+      "publishedAt": "2026-12-15T08:40:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
-      "id": "023cd4037dc2",
-      "title": "Amazon Managed Service for Apache Flink reduces downtime during application updates, maintenance, and scaling by 70%",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/managed-flink-reduces-downtime/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T22:31:00.000Z"
+      "id": "d4b113ce4c46",
+      "title": "Compose Previews, Crashlytics signals, profiling, and 40+ skills — what's new in Android CLI and skills",
+      "url": "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_186_1_24313f7522_LhuQg.webp"
     },
     {
-      "id": "6b9c8bbc8108",
-      "title": "Amazon Cognito launches version 10 of the Identity SDK for JavaScript",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-js-sdk-v10/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T19:00:00.000Z"
+      "id": "f12751545a33",
+      "title": "Introducing the Refreshed AndroidX Biometric Libraries: Built for Jetpack Compose and Modern Android",
+      "url": "https://developer.android.com/blog/posts/androidx-biometric-libraries-jetpack-compose-android",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/ABL_170_Refreshed_Android_X_Biometric_Libraries_Blog_DESIGN_Header_and_metadataai_17a76cfc68_ZGiPW9.webp"
     },
     {
-      "id": "643fe3a9d6d0",
-      "title": "AWS announces general availability of Policy-Based Routing on AWS Transit Gateway",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-transit-gateway-policy-based-routing/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-14T18:23:00.000Z"
+      "id": "8e284f426b33",
+      "title": "This Week in Spring - December 15th, 2026",
+      "url": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-15T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "5176fac21555",
+      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
+      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
+      "source": "Kubernetes Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "31cf78071e7b",
@@ -296,6 +314,24 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
     },
     {
+      "id": "f48d5ccc97c0",
+      "title": "New to the web platform in November",
+      "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
+      "source": "web.dev",
+      "category": "frontend",
+      "publishedAt": "2026-12-14T08:00:00.000Z",
+      "imageUrl": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png"
+    },
+    {
+      "id": "3601922955bc",
+      "title": "Spring Office Hours Podcast: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁",
+      "url": "https://spring.io/blog/2026/12/14/spring-office-hours-podcast-S5E33",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-14T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
       "id": "8976ba4841b8",
       "title": "Dispatches from O'Reilly: The interfaces are arriving",
       "url": "https://stackoverflow.blog/2026/12/11/dispatches-from-o-reilly-the-interfaces-are-arriving/",
@@ -314,24 +350,6 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/styling_audio_and_video_with_CSS.png"
     },
     {
-      "id": "f3519cac878c",
-      "title": "Direct3D 12 video encoding ships in Chrome on Windows",
-      "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
-      "source": "Chrome Developers",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "imageUrl": "https://developer.chrome.com/static/blog/d3d12-video-encoding/images/thumbnail.png"
-    },
-    {
-      "id": "1be1ada625a9",
-      "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
-      "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
-      "source": "Chrome Developers",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "imageUrl": "https://developer.chrome.com/static/blog/chrome-devtools-agentic-era-2026/images/thumbnail.png"
-    },
-    {
       "id": "8c1be17c4ba0",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -339,33 +357,6 @@
       "category": "tools",
       "publishedAt": "2026-12-10T22:01:44.000Z",
       "imageUrl": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png"
-    },
-    {
-      "id": "6a0d0cf051f5",
-      "title": "::highlight()",
-      "url": "https://css-tricks.com/almanac/pseudo-selectors/h/highlight/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-10T15:11:28.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-    },
-    {
-      "id": "964d1fe674eb",
-      "title": "Start building audio experiences for intelligent eyewear today",
-      "url": "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/image_7_41c39ddd7d_2uTjPV.webp"
-    },
-    {
-      "id": "65dae2b6450c",
-      "title": "Managed Certificates with Spring Vault",
-      "url": "https://spring.io/blog/2026/12/10/vault-managed-certificates",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
       "id": "f1dddd76a484",
@@ -395,30 +386,22 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2024.24.0%20(LTS)"
     },
     {
-      "id": "2a743be68a4d",
-      "title": "Spring Tools 5.5.0 released",
-      "url": "https://spring.io/blog/2026/12/09/spring-tools-5-5-0-released",
-      "source": "Spring Blog",
-      "category": "backend",
+      "id": "323aadbc3449",
+      "title": "React Native 0.89 - Swift Package Manager by Default, iPhone Duo Improvements, structuredClone and Shared Animation Backend by Default",
+      "url": "https://reactnative.dev/blog/2026/12/09/react-native-0.89",
+      "source": "React Native",
+      "category": "mobile",
       "publishedAt": "2026-12-09T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
+      "imageUrl": "https://reactnative.dev/blog/assets/0.89-scrollview-insets.png"
     },
     {
-      "id": "da65197b3cc3",
-      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
-      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
-      "source": "Kubernetes Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-08T18:00:00.000Z"
-    },
-    {
-      "id": "2543b91ef09c",
-      "title": "To Catch an Uplift: Measuring the Impact of Ads on Netflix",
-      "url": "https://netflixtechblog.com/to-catch-an-uplift-measuring-the-impact-of-ads-on-netflix-b5f3e838b56d?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
+      "id": "93f6f2504587",
+      "title": "How to Use Docker Sandboxes with Aider",
+      "url": "https://www.docker.com/blog/docker-sandboxes-aider/",
+      "source": "Docker Blog",
       "category": "tools",
-      "publishedAt": "2026-12-07T17:01:02.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*X77zbtWJydcVUqDspsbmxg.png"
+      "publishedAt": "2026-12-08T14:00:00.000Z",
+      "imageUrl": "https://www.docker.com/app/uploads/2026/12/image1.png"
     },
     {
       "id": "b009524e7370",
@@ -428,6 +411,23 @@
       "category": "languages",
       "publishedAt": "2026-12-04T18:47:44.000Z",
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
+    },
+    {
+      "id": "8e74481877e0",
+      "title": "From sovereign datacenters to the factory floor: Azure on your terms at Microsoft Ignite 2026",
+      "url": "https://azure.microsoft.com/en-us/blog/from-sovereign-datacenters-to-the-factory-floor-azure-on-your-terms-at-microsoft-ignite-2026/",
+      "source": "Azure",
+      "category": "cloud",
+      "publishedAt": "2026-12-02T17:00:00.000Z",
+      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/Physical-AI-image-for-DP-blog_B-1024x576.jpg"
+    },
+    {
+      "id": "da65197b3cc3",
+      "title": "Kueue Now Works with Karpenter: Capacity-Aware Admission with CapacityBuffers",
+      "url": "https://kubernetes.io/blog/2026/12/08/kueue-karpenter-capacitybuffers/",
+      "source": "Kubernetes Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-08T18:00:00.000Z"
     }
   ]
 }
