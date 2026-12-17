@@ -1,6 +1,33 @@
 {
-  "generatedAt": "2026-12-16T19:44:19.682Z",
+  "generatedAt": "2026-12-17T16:10:55.086Z",
   "items": [
+    {
+      "id": "286a77655b83",
+      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
+      "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T16:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GFS___Antler_Company_blog_2436_x_1200_px.max-600x600.jpg"
+    },
+    {
+      "id": "c4b0537d737b",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "e92f8f9a3279",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+    },
     {
       "id": "24d5705315e0",
       "title": "Closing the loop from AI insights to action with one semantic model",
@@ -53,7 +80,7 @@
       "source": "Cloudflare Blog",
       "category": "cloud",
       "publishedAt": "2026-12-16T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XTXT700C6Y8ZSFKMQMM16J.png"
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MA0830F64FT4GD50V0G3RP2V.01MA0830RK6H82HGS7W3FN2D1E.png"
     },
     {
       "id": "7eadef5e2364",
@@ -101,15 +128,6 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/GoogleFlowAgent_BlogHero_FINAL_.max-600x600.format-webp.webp"
     },
     {
-      "id": "4a027f04eea3",
-      "title": "How Gemini 4 is helping scientists accelerate their research",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-15T17:30:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/accelerating-science__header__1.max-600x600.format-webp.webp"
-    },
-    {
       "id": "66e7b70f0312",
       "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
       "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
@@ -126,15 +144,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-14T17:00:52.000Z",
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png"
-    },
-    {
-      "id": "657382ad601c",
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "source": "Azure",
-      "category": "ai",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/06/CLO24-Azure-Fintech-022-scaled.jpg"
     },
     {
       "id": "9dadb4b994bc",
@@ -155,21 +164,55 @@
       "imageUrl": "https://files.smashing.media/articles/moving-beyond-flat-design-interactive-experiences/1-liquid-glass-announcement.png"
     },
     {
-      "id": "c4d58e0848d0",
-      "title": "Scaling React Native Binary Downloads with a Maven Proxy",
-      "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
-      "source": "React Native",
-      "category": "mobile",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "imageUrl": "https://reactnative.dev/blog/assets/maven-proxy-npm-downloads.svg"
+      "id": "b13d8df25deb",
+      "title": "A Bootiful Podcast: Ben Hale, Distinguished Engineer at Broadcom and architect for Tanzu",
+      "url": "https://spring.io/blog/2026/12/17/a-bootiful-podcast-ben-hale",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
-      "id": "5bd0018e0292",
-      "title": "Amazon EC2 M8a instances now available in the Europe (Stockholm) Region",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-stockholm/",
+      "id": "a21515954501",
+      "title": "The X-Forwarded-* vs Forwarded Header Conundrum",
+      "url": "https://spring.io/blog/2026/12/17/forwarded-headers-safer-defaults",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "e71a878aa517",
+      "title": "Announcing rustup 1.29.4",
+      "url": "https://blog.rust-lang.org/2026/12/17/Rustup-1.29.4/",
+      "source": "Rust Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-17T00:00:00.000Z",
+      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
+    },
+    {
+      "id": "1095d097f130",
+      "title": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
       "source": "AWS",
       "category": "cloud",
-      "publishedAt": "2026-12-16T17:58:00.000Z"
+      "publishedAt": "2026-12-16T23:00:00.000Z"
+    },
+    {
+      "id": "b635011f7918",
+      "title": "Amazon Aurora DSQL now supports savepoints",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-savepoints/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-16T21:55:00.000Z"
+    },
+    {
+      "id": "5bf8edff2fab",
+      "title": "Amazon FSx for OpenZFS now supports up to 16x more volumes per file system and up to 20x more user and group quotas per volume",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-fsx-openzfs-higher-volumes-and-user-group-quotas/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-16T19:58:00.000Z"
     },
     {
       "id": "43c0f01b1d2e",
@@ -181,29 +224,13 @@
       "imageUrl": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png"
     },
     {
-      "id": "3bbd72705ab2",
-      "title": "Amazon Connect Customer makes it easier to authenticate data requests in agentic CX designer",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-customer-agentic-cx-oauth/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-16T17:13:00.000Z"
-    },
-    {
-      "id": "14e73d75d85c",
-      "title": "How Moloco processes 1 trillion bid requests with Google Cloud’s borderless Lakehouse",
-      "url": "https://cloud.google.com/blog/products/data-analytics/moloco-scales-data-pipelines-with-borderless-lakehouse/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-16T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Data_Analytics_JooYPJr.max-2500x2500.jpg"
-    },
-    {
-      "id": "f92912badf8c",
-      "title": "AWS Security Hub now includes core capabilities at no additional charge",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-16T14:00:00.000Z"
+      "id": "16ac8d8e24f6",
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-16T15:12:41.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png"
     },
     {
       "id": "d5e23f86e9db",
@@ -222,6 +249,15 @@
       "category": "mobile",
       "publishedAt": "2026-12-15T18:00:13.000Z",
       "imageUrl": "https://developer.apple.com/news/images/og/apple-developer-og.png"
+    },
+    {
+      "id": "36c8416f42f8",
+      "title": "frame-sizing",
+      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-15T14:50:05.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
     },
     {
       "id": "8ed5142a8144",
@@ -249,15 +285,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "imageUrl": "https://developer.android.com/static/blog/assets/ABL_186_1_24313f7522_LhuQg.webp"
-    },
-    {
-      "id": "8e284f426b33",
-      "title": "This Week in Spring - December 15th, 2026",
-      "url": "https://spring.io/blog/2026/12/15/this-week-in-spring-december-15th-2026",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-15T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
       "id": "5176fac21555",
@@ -295,6 +322,15 @@
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/751dae65e9dfa3fa920e2e69dd68f6a3b9970f5b-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format"
     },
     {
+      "id": "a5e740003f18",
+      "title": "Clarifying random() Cache",
+      "url": "https://css-tricks.com/css-random-cache/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-14T14:48:55.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+    },
+    {
       "id": "f48d5ccc97c0",
       "title": "New to the web platform in November",
       "url": "https://web.dev/blog/web-platform-11-2026?hl=en",
@@ -302,15 +338,6 @@
       "category": "frontend",
       "publishedAt": "2026-12-14T08:00:00.000Z",
       "imageUrl": "https://web.dev/static/blog/web-platform-11-2026/image/cover.png"
-    },
-    {
-      "id": "3601922955bc",
-      "title": "Spring Office Hours Podcast: S5E33 - 2026 Year in Review and a Developer Gift Guide 🎁",
-      "url": "https://spring.io/blog/2026/12/14/spring-office-hours-podcast-S5E33",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-14T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
       "id": "8976ba4841b8",
@@ -322,24 +349,6 @@
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/f67d094b96bec257c2011a99f351211c369ba0b2-12000x6300.jpg?w=1200&h=630&auto=format"
     },
     {
-      "id": "f3519cac878c",
-      "title": "Direct3D 12 video encoding ships in Chrome on Windows",
-      "url": "https://developer.chrome.com/blog/d3d12-video-encoding?hl=en",
-      "source": "Chrome Developers",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "imageUrl": "https://developer.chrome.com/static/blog/d3d12-video-encoding/images/thumbnail.png"
-    },
-    {
-      "id": "1be1ada625a9",
-      "title": "Chrome DevTools' first year in the agentic era: How it all fits together",
-      "url": "https://developer.chrome.com/blog/chrome-devtools-agentic-era-2026?hl=en",
-      "source": "Chrome Developers",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T08:00:00.000Z",
-      "imageUrl": "https://developer.chrome.com/static/blog/chrome-devtools-agentic-era-2026/images/thumbnail.png"
-    },
-    {
       "id": "8c1be17c4ba0",
       "title": "Update on the May 2026 GitHub security incident",
       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
@@ -349,31 +358,13 @@
       "imageUrl": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png"
     },
     {
-      "id": "46157447df72",
-      "title": "Astro 7.5",
-      "url": "https://astro.build/blog/astro-750/",
-      "source": "Astro Blog",
-      "category": "frontend",
+      "id": "c4d58e0848d0",
+      "title": "Scaling React Native Binary Downloads with a Maven Proxy",
+      "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
+      "source": "React Native",
+      "category": "mobile",
       "publishedAt": "2026-12-10T00:00:00.000Z",
-      "imageUrl": "https://astro.build/_astro/og-astro-7.5.XoZ-kCEp.png"
-    },
-    {
-      "id": "f1dddd76a484",
-      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
-      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
-      "source": "Node.js Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-09T23:46:58.000Z",
-      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.3.0%20(Alpha)"
-    },
-    {
-      "id": "32e2a65cb58d",
-      "title": "Meet Maturing Design Systems, A Brand-New Smashing Book",
-      "url": "https://smashingmagazine.com/2026/12/maturing-design-systems-pre-release/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-09T11:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/maturing-design-systems-release/maturing-design-systems-topple-high-res-opt.png"
+      "imageUrl": "https://reactnative.dev/blog/assets/maven-proxy-npm-downloads.svg"
     },
     {
       "id": "323aadbc3449",
@@ -401,6 +392,15 @@
       "category": "languages",
       "publishedAt": "2026-12-04T18:47:44.000Z",
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
+    },
+    {
+      "id": "f1dddd76a484",
+      "title": "Node.js 27.0.0-alpha.0.3.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.3.0",
+      "source": "Node.js Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-09T23:46:58.000Z",
+      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.3.0%20(Alpha)"
     },
     {
       "id": "782359039385",
