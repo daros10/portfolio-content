@@ -1,14 +1,59 @@
 {
-  "generatedAt": "2026-12-18T16:00:12.098Z",
+  "generatedAt": "2026-12-19T15:16:42.899Z",
   "items": [
     {
-      "id": "286a77655b83",
-      "title": "Bringing frontier AI to the earliest-stage startups: Google for Startups partners with Antler",
-      "url": "https://cloud.google.com/blog/topics/startups/google-for-startups-partners-with-antler/",
+      "id": "553b4a6b4031",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "tools",
+      "publishedAt": "2026-12-19T11:16:31.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*1M8jOLbOfP4tG3IfWwV1GQ.png"
+    },
+    {
+      "id": "51792dbb7157",
+      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
+      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
       "source": "Google Cloud Blog",
       "category": "ai",
-      "publishedAt": "2026-12-18T01:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/GFS___Antler_Company_blog_2436_x_1200_px.max-600x600.jpg"
+      "publishedAt": "2026-12-18T21:30:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/image1_QfCQ5MT.gif"
+    },
+    {
+      "id": "7d7079a0abaf",
+      "title": "Dive into agentic coding",
+      "url": "https://developer.apple.com/news/?id=35iax50x",
+      "source": "Apple Developer",
+      "category": "mobile",
+      "publishedAt": "2026-12-18T20:00:07.000Z",
+      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
+    },
+    {
+      "id": "a5dfd73aa99d",
+      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
+      "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-18T20:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_LhRs1It.max-1000x1000.png"
+    },
+    {
+      "id": "8c3a8c7f781d",
+      "title": "Observing BGP during an RPKI outage",
+      "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-18T16:45:08.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5051ZK2Z7HG3N0AJFVK868.png"
+    },
+    {
+      "id": "6bce76f2428a",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
     },
     {
       "id": "91706a6749a5",
@@ -47,22 +92,13 @@
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Finance_iOSApp_SocialShare_2784.max-600x600.format-webp_7tnTmM5.webp"
     },
     {
-      "id": "8c03f5498158",
-      "title": "From 24 hours to 6 seconds: Support agents with ADK and Cloud SQL",
-      "url": "https://cloud.google.com/blog/topics/developers-practitioners/from-24-hours-to-6-seconds-support-agents-with-adk-and-cloud-sql/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/from-24-hours-to-6-seconds-support-agents-wi.max-600x600_VRWXpuo.jpg"
-    },
-    {
-      "id": "c4b0537d737b",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "source": "Google AI Blog",
+      "id": "b4b49563850f",
+      "title": "Inside the AI datacenter: How Microsoft and NVIDIA engineer for scale",
+      "url": "https://azure.microsoft.com/en-us/blog/inside-the-ai-datacenter-how-microsoft-and-nvidia-engineer-for-scale/",
+      "source": "Azure",
       "category": "ai",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_thumbnail.max-600x600.format-webp.webp"
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/08/CLO20b_Madeleine_office_002-scaled.jpg"
     },
     {
       "id": "e92f8f9a3279",
@@ -72,6 +108,15 @@
       "category": "frontend",
       "publishedAt": "2026-12-17T08:00:00.000Z",
       "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+    },
+    {
+      "id": "d37e35cb71f6",
+      "title": "Sovereignty you can verify: How Microsoft and Intel® build trust into every layer",
+      "url": "https://azure.microsoft.com/en-us/blog/sovereignty-you-can-verify-how-microsoft-and-intel-build-trust-into-every-layer/",
+      "source": "Azure",
+      "category": "cloud",
+      "publishedAt": "2026-12-16T21:00:00.000Z",
+      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/12/microsoft-intel-sovereignty-continuum-video-1024x576.webp"
     },
     {
       "id": "b051117816f0",
@@ -90,15 +135,6 @@
       "category": "cloud",
       "publishedAt": "2026-12-16T14:00:00.000Z",
       "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png"
-    },
-    {
-      "id": "ac34910a5470",
-      "title": "So much crawling goes to waste. We looked at how to make it smarter.",
-      "url": "https://blog.cloudflare.com/crawler-waste-freshness/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MA0830F64FT4GD50V0G3RP2V.01MA0830RK6H82HGS7W3FN2D1E.png"
     },
     {
       "id": "7eadef5e2364",
@@ -137,15 +173,6 @@
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*hHcY9pOYDNEkuLuu11gwRw.png"
     },
     {
-      "id": "66e7b70f0312",
-      "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-15T16:00:00.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/cost-and-energy-per-attempt.png"
-    },
-    {
       "id": "a5a959135c7c",
       "title": "Scale your subscriptions with Group Purchases",
       "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
@@ -155,22 +182,55 @@
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png"
     },
     {
-      "id": "657382ad601c",
-      "title": "The path from AI spend to AI value runs through your infrastructure",
-      "url": "https://azure.microsoft.com/en-us/blog/the-path-from-ai-spend-to-ai-value-runs-through-your-infrastructure/",
-      "source": "Azure",
-      "category": "ai",
-      "publishedAt": "2026-12-14T17:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/06/CLO24-Azure-Fintech-022-scaled.jpg"
+      "id": "16a78c479c12",
+      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-18T22:43:00.000Z"
     },
     {
-      "id": "947d6f92b604",
-      "title": "Inference in Netflix’s Model Serving: From Classical ML to LLMs",
-      "url": "https://netflixtechblog.com/inference-in-netflixs-model-serving-from-classical-ml-to-llms-28ba6b9b08f1?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
+      "id": "76c423b706ee",
+      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
+      "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-18T20:30:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/32_-_Startups_xCr8xFB.max-2600x2600.jpg"
+    },
+    {
+      "id": "c71d593063dd",
+      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-18T19:32:00.000Z"
+    },
+    {
+      "id": "4fb48a28d1ea",
+      "title": "What we shipped on Docker Hub in 2026",
+      "url": "https://www.docker.com/blog/what-we-shipped-on-docker-hub-in-2026/",
+      "source": "Docker Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-18T17:00:00.000Z",
+      "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
+    },
+    {
+      "id": "225fdd68a358",
+      "title": "Prompts aren't guardrails: securing AI agents at the API layer",
+      "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
+      "source": "Stack Overflow Blog",
       "category": "ai",
-      "publishedAt": "2026-12-11T17:01:03.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*XiCUhwch_csf7qKEmb0XOA.png"
+      "publishedAt": "2026-12-18T16:25:42.000Z"
+    },
+    {
+      "id": "73873f474fc5",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/adding-custom-codeql-queries-to-code-scanning/header.png"
     },
     {
       "id": "cbd068f0c0d7",
@@ -182,24 +242,6 @@
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Gemini_Generated_Image_dea957a59de02b4a.jpeg"
     },
     {
-      "id": "94172b436b15",
-      "title": "Spring AMQP 4.2.1, 4.1.4 and 4.0.8 Available",
-      "url": "https://spring.io/blog/2026/12/18/spring-amqp-4-2-1-available",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
-      "id": "a95d5558ff08",
-      "title": "Spring Integration 7.2.1, 7.1.4 and 7.0.9 Available",
-      "url": "https://spring.io/blog/2026/12/18/spring-integration-7-2-1-available",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-18T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
       "id": "d4e1a5dc598c",
       "title": "crates.io: API changes for crate versions",
       "url": "https://blog.rust-lang.org/2026/12/18/crates-io-api-crate-versions/",
@@ -207,30 +249,6 @@
       "category": "languages",
       "publishedAt": "2026-12-18T00:00:00.000Z",
       "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
-    },
-    {
-      "id": "40e5d816bc79",
-      "title": "Apache Iceberg materialized views now build entire data lake pipelines in SQL and run queries up to 9x faster",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/iceberg-materialized-views-for-data-pipelines/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T22:56:00.000Z"
-    },
-    {
-      "id": "fd66e48ea86c",
-      "title": "AWS CloudFormation introduces stack alias to simplify stack renaming",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cloudformation-stack-aliases/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T22:00:00.000Z"
-    },
-    {
-      "id": "5fa0d5e8fcca",
-      "title": "Amazon Connect expands Answering Machine Detection to all outbound calls",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-answering-machine-detection/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-17T21:10:00.000Z"
     },
     {
       "id": "fe4f1a9974b4",
@@ -350,15 +368,6 @@
       "imageUrl": "https://developer.android.com/static/blog/assets/04_Blog_Strapi_Banner_V6_cb105d2df4_ZY7RB9.webp"
     },
     {
-      "id": "58587c71e361",
-      "title": "Get ready with the latest beta releases",
-      "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
-      "source": "Apple Developer",
-      "category": "mobile",
-      "publishedAt": "2026-12-15T18:00:13.000Z",
-      "imageUrl": "https://developer.apple.com/news/images/og/apple-developer-og.png"
-    },
-    {
       "id": "36c8416f42f8",
       "title": "frame-sizing",
       "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
@@ -375,15 +384,6 @@
       "category": "frontend",
       "publishedAt": "2026-12-15T10:00:00.000Z",
       "imageUrl": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
-    },
-    {
-      "id": "02c79296ab74",
-      "title": "Data is a civil liberties issue",
-      "url": "https://stackoverflow.blog/2026/12/15/data-is-a-civil-liberties-issue/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-15T08:40:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
       "id": "179dd2b0c4ea",
@@ -404,23 +404,6 @@
       "imageUrl": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png"
     },
     {
-      "id": "5176fac21555",
-      "title": "Joint Statement on sorona.xyz and Vulnerability Disclosures",
-      "url": "https://kubernetes.io/blog/2026/12/15/sorona-statement/",
-      "source": "Kubernetes Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "acd452acb640",
-      "title": "The hunt for Black October: Q&A on security vulnerabilities with Elyse Gunn of Nasuni",
-      "url": "https://stackoverflow.blog/2026/12/14/the-hunt-for-black-october-q-and-a-on-security-vulnerabilities-with-elyse-gunn-of-nasuni/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-14T16:04:08.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/751dae65e9dfa3fa920e2e69dd68f6a3b9970f5b-12000x6293.jpg?rect=7,0,11987,6293&w=1200&h=630&auto=format"
-    },
-    {
       "id": "a5e740003f18",
       "title": "Clarifying random() Cache",
       "url": "https://css-tricks.com/css-random-cache/",
@@ -428,6 +411,24 @@
       "category": "frontend",
       "publishedAt": "2026-12-14T14:48:55.000Z",
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+    },
+    {
+      "id": "b009524e7370",
+      "title": "Announcing TypeScript 7.1 RC",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
+      "source": "TypeScript DevBlog",
+      "category": "languages",
+      "publishedAt": "2026-12-04T18:47:44.000Z",
+      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
+    },
+    {
+      "id": "1b2f4b2dbaa6",
+      "title": "Announcing Rust 1.100.1",
+      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
+      "source": "Rust Blog",
+      "category": "languages",
+      "publishedAt": "2026-11-27T00:00:00.000Z",
+      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
     }
   ]
 }
