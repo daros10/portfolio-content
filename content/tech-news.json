@@ -1,6 +1,42 @@
 {
-  "generatedAt": "2026-12-20T15:29:31.936Z",
+  "generatedAt": "2026-12-21T19:37:37.598Z",
   "items": [
+    {
+      "id": "27987d8078b7",
+      "title": "Building a Real-Time Ads Entity Graph",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "tools",
+      "publishedAt": "2026-12-21T18:20:37.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png"
+    },
+    {
+      "id": "ba722fd91068",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "source": "Google Cloud Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_in_AI_infrastructure.max-600x600.jpg"
+    },
+    {
+      "id": "626e19218a68",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cloud_CISO_Perspectives_header_4_Blue.max-600x600.png"
+    },
+    {
+      "id": "1ad1d7163ec8",
+      "title": "Introducing global rate limiting",
+      "url": "https://blog.cloudflare.com/global-rate-limiting/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png"
+    },
     {
       "id": "553b4a6b4031",
       "title": "Generative Recommendation at Netflix with Semantic IDs",
@@ -29,15 +65,6 @@
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
     },
     {
-      "id": "a5dfd73aa99d",
-      "title": "How our field engineers fixed production issues faster with real-time agent evaluation",
-      "url": "https://cloud.google.com/blog/topics/consulting/fix-production-issues-faster-with-real-time-agent-evaluation/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-18T20:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/image1_LhRs1It.max-1000x1000.png"
-    },
-    {
       "id": "8c3a8c7f781d",
       "title": "Observing BGP during an RPKI outage",
       "url": "https://blog.cloudflare.com/bgp-during-rpki-outage/",
@@ -54,15 +81,6 @@
       "category": "ai",
       "publishedAt": "2026-12-18T16:00:00.000Z",
       "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "91706a6749a5",
-      "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
-      "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-17T23:34:10.000Z",
-      "imageUrl": "https://i.ytimg.com/vi/BGAVxG5_ybs/hqdefault.jpg"
     },
     {
       "id": "77decea1caa8",
@@ -128,15 +146,6 @@
       "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9XX5C0TG4M506VGWSYYBA3F.png"
     },
     {
-      "id": "727ba521d56f",
-      "title": "You can't leak an OIDC token your Worker never sees: OIDC bindings for Workers",
-      "url": "https://blog.cloudflare.com/oidc-workers-bindings/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-16T14:00:00.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01M9Y4A19P58G7A74QPKAJRWP2.png"
-    },
-    {
       "id": "7eadef5e2364",
       "title": "Introducing Kotlin Long-Term Security Support",
       "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
@@ -144,15 +153,6 @@
       "category": "languages",
       "publishedAt": "2026-12-16T07:37:43.000Z",
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
-    },
-    {
-      "id": "a57d9106c29c",
-      "title": "Kubernetes v1.38: The Lotus of the Heart",
-      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/",
-      "source": "Kubernetes Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "imageUrl": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/k8s-v1.38.svg"
     },
     {
       "id": "bd229a4ee06a",
@@ -164,47 +164,72 @@
       "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Ch6SRq7YTRXlLZ0Jt3sVuw.png"
     },
     {
-      "id": "4810c2a10816",
-      "title": "How Netflix Sees Inside GenAI Requests",
-      "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
+      "id": "7affbb276cc6",
+      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
+      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
+      "source": "Kubernetes Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-21T18:30:00.000Z"
+    },
+    {
+      "id": "a1a890e0b687",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "url": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "source": "Hugging Face",
+      "category": "ai",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif"
+    },
+    {
+      "id": "db3041f91433",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub Blog",
       "category": "tools",
-      "publishedAt": "2026-12-15T18:05:43.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*hHcY9pOYDNEkuLuu11gwRw.png"
+      "publishedAt": "2026-12-21T17:30:16.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
     },
     {
-      "id": "a5a959135c7c",
-      "title": "Scale your subscriptions with Group Purchases",
-      "url": "https://developer.apple.com/news/scale-subscriptions-with-group-purchases",
-      "source": "Apple Developer",
-      "category": "mobile",
-      "publishedAt": "2026-12-14T17:00:52.000Z",
-      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/00B50746-8502-47F4-941A-E10281C4C519/1024.png"
+      "id": "3b4ef1411c1b",
+      "title": "So Your Agent Is Testing Its Own Assumptions",
+      "url": "https://stackoverflow.blog/2026/12/21/so-your-agent-is-testing-its-own-assumptions/",
+      "source": "Stack Overflow Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-21T17:17:53.000Z"
     },
     {
-      "id": "16a78c479c12",
-      "title": "AWS Control Tower AFT 1.25.0 adds AWS European Sovereign Cloud and security controls",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-control-tower-aft/",
+      "id": "5ab3ef17ec57",
+      "title": "Getting ready for 2026 results: A look back on Developer Survey findings",
+      "url": "https://stackoverflow.blog/2026/12/21/getting-ready-for-2026-results-a-look-back-on-developer-survey-findings/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-21T16:07:31.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/f1eaeb7033473c3cb15daf4abd4560630f1c5393-1200x627.png?rect=3,0,1194,627&w=1200&h=630&auto=format"
+    },
+    {
+      "id": "ab910b34b18d",
+      "title": "OpenAI Voyager program is now available to AWS customers in gated preview",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/openai-voyager-program-gpt-ada-amazon-bedrock/",
       "source": "AWS",
       "category": "cloud",
-      "publishedAt": "2026-12-18T22:43:00.000Z"
+      "publishedAt": "2026-12-21T16:06:00.000Z"
     },
     {
-      "id": "76c423b706ee",
-      "title": "How 10 cybersecurity startups are turning autonomous defense into a growth engine",
-      "url": "https://cloud.google.com/blog/topics/startups/how-10-cybersecurity-startups-are-turning-autonomous-defense-into-a-growth-engine/",
-      "source": "Google Cloud Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-18T20:30:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/32_-_Startups_xCr8xFB.max-2600x2600.jpg"
-    },
-    {
-      "id": "c71d593063dd",
-      "title": "Amazon Aurora DSQL now supports three-active multi-Region cluster peering",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aurora-dsql-three-active-multi-region-cluster-peering/",
+      "id": "b844d891818c",
+      "title": "Amazon Connect Customer simplifies Cases APIs for faster integration",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-simplifies-cases-apis",
       "source": "AWS",
       "category": "cloud",
-      "publishedAt": "2026-12-18T19:32:00.000Z"
+      "publishedAt": "2026-12-21T16:00:00.000Z"
+    },
+    {
+      "id": "5ee45df49d7e",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
     },
     {
       "id": "4fb48a28d1ea",
@@ -214,14 +239,6 @@
       "category": "tools",
       "publishedAt": "2026-12-18T17:00:00.000Z",
       "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
-    },
-    {
-      "id": "225fdd68a358",
-      "title": "Prompts aren't guardrails: securing AI agents at the API layer",
-      "url": "https://stackoverflow.blog/2026/12/18/prompts-aren-t-guardrails-securing-ai-agents-at-the-api-layer/",
-      "source": "Stack Overflow Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-18T16:25:42.000Z"
     },
     {
       "id": "73873f474fc5",
@@ -269,15 +286,6 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.4.0%20(Alpha)"
     },
     {
-      "id": "414b6f6b9257",
-      "title": "Docker Sandboxes Now Come with Built-in Inference",
-      "url": "https://www.docker.com/blog/docker-sandboxes-built-in-inference/",
-      "source": "Docker Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-17T16:30:00.000Z",
-      "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
-    },
-    {
       "id": "832ffc49d85c",
       "title": "Node.js 26.15.1 (LTS)",
       "url": "https://nodejs.org/en/blog/release/v26.15.1",
@@ -285,6 +293,15 @@
       "category": "backend",
       "publishedAt": "2026-12-17T15:18:49.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.1%20(LTS)"
+    },
+    {
+      "id": "307e685b195c",
+      "title": "Polyfill view transitions with view-transitions-mock",
+      "url": "https://developer.chrome.com/blog/view-transitions-mock?hl=en",
+      "source": "Chrome Developers",
+      "category": "frontend",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "imageUrl": "https://developer.chrome.com/static/blog/view-transitions-mock/image/thumbnail.png"
     },
     {
       "id": "e53cf76d54f9",
@@ -332,15 +349,6 @@
       "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
     },
     {
-      "id": "43c0f01b1d2e",
-      "title": "How to use evals to make GitHub Copilot more effective",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-16T17:31:44.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/how-to-use-evals-to-make-github-copilot-more-effective/header.png"
-    },
-    {
       "id": "16ac8d8e24f6",
       "title": "Remixable Scrollytelling With Animation Timelines",
       "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
@@ -368,6 +376,15 @@
       "imageUrl": "https://developer.android.com/static/blog/assets/04_Blog_Strapi_Banner_V6_cb105d2df4_ZY7RB9.webp"
     },
     {
+      "id": "58587c71e361",
+      "title": "Get ready with the latest beta releases",
+      "url": "https://developer.apple.com/news/get-ready-with-latest-beta-27-4",
+      "source": "Apple Developer",
+      "category": "mobile",
+      "publishedAt": "2026-12-15T18:00:13.000Z",
+      "imageUrl": "https://developer.apple.com/news/images/og/apple-developer-og.png"
+    },
+    {
       "id": "36c8416f42f8",
       "title": "frame-sizing",
       "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
@@ -386,15 +403,6 @@
       "imageUrl": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
     },
     {
-      "id": "179dd2b0c4ea",
-      "title": "Debug Chrome extensions end to end with Puppeteer and Chrome DevTools for agents",
-      "url": "https://developer.chrome.com/blog/debug-extensions-puppeteer-devtools-agents?hl=en",
-      "source": "Chrome Developers",
-      "category": "frontend",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "imageUrl": "https://developer.chrome.com/static/blog/debug-extensions-puppeteer-devtools-agents/images/thumbnail.png"
-    },
-    {
       "id": "62559889faa9",
       "title": "What's new in WebGPU (Chrome 157-160)",
       "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
@@ -404,13 +412,13 @@
       "imageUrl": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png"
     },
     {
-      "id": "a5e740003f18",
-      "title": "Clarifying random() Cache",
-      "url": "https://css-tricks.com/css-random-cache/",
-      "source": "CSS-Tricks",
+      "id": "9dadb4b994bc",
+      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+      "source": "Angular Blog",
       "category": "frontend",
-      "publishedAt": "2026-12-14T14:48:55.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/dice-cube.webp"
+      "publishedAt": "2026-12-11T15:01:06.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
     },
     {
       "id": "b009524e7370",
@@ -420,15 +428,6 @@
       "category": "languages",
       "publishedAt": "2026-12-04T18:47:44.000Z",
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
-    },
-    {
-      "id": "1b2f4b2dbaa6",
-      "title": "Announcing Rust 1.100.1",
-      "url": "https://blog.rust-lang.org/2026/11/27/Rust-1.100.1/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-11-27T00:00:00.000Z",
-      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
     }
   ]
 }
