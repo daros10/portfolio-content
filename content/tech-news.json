@@ -1,6 +1,24 @@
 {
-  "generatedAt": "2026-12-23T16:57:50.342Z",
+  "generatedAt": "2026-12-24T16:57:32.559Z",
   "items": [
+    {
+      "id": "004b0485ead9",
+      "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+      "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+      "source": "Cloudflare Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T20:11:04.000Z",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAJ6HRKC25689X276V1CN1VY.png"
+    },
+    {
+      "id": "909c3fc57719",
+      "title": "Age assurance frameworks and updates",
+      "url": "https://developer.apple.com/news/age-assurance-frameworks-and-updates",
+      "source": "Apple Developer",
+      "category": "mobile",
+      "publishedAt": "2026-12-23T17:00:45.000Z",
+      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/651B2B1D-AA2B-4525-8545-80C08DC9EE60/1024.png"
+    },
     {
       "id": "6410b97945af",
       "title": "High frequency: Inside the ever-evolving world of *Wuthering Waves*",
@@ -27,15 +45,6 @@
       "category": "cloud",
       "publishedAt": "2026-12-22T18:28:16.000Z",
       "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png"
-    },
-    {
-      "id": "cf6d5288e36e",
-      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
-      "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
-      "source": "Cloudflare Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-22T17:10:18.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png"
     },
     {
       "id": "dbd5e947011a",
@@ -137,6 +146,15 @@
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
     },
     {
+      "id": "6bce76f2428a",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
+    },
+    {
       "id": "d1a6eb4bb33e",
       "title": "Announcing TypeScript 7.1",
       "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
@@ -146,13 +164,62 @@
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-stable-wall-compare-dark-1.png"
     },
     {
-      "id": "e92f8f9a3279",
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+      "id": "c4a69e1d3c43",
+      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
+      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "9647fb78edb3",
+      "title": "Announcing Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "source": "Rust Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
+    },
+    {
+      "id": "918198f1baf4",
+      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T22:23:00.000Z"
+    },
+    {
+      "id": "766948942118",
+      "title": "“It builds” is not “it's trustworthy”",
+      "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-23T21:59:06.000Z"
+    },
+    {
+      "id": "642f025d0ac0",
+      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T20:37:00.000Z"
+    },
+    {
+      "id": "8c02d1a84fe6",
+      "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
+      "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
+      "source": "Kubernetes Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T18:30:00.000Z"
+    },
+    {
+      "id": "097a052ee909",
+      "title": "New AWS experience now places builders in four additional AWS Regions",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-23T18:11:00.000Z"
     },
     {
       "id": "2dff1ca93686",
@@ -162,38 +229,6 @@
       "category": "backend",
       "publishedAt": "2026-12-23T16:19:39.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.5.0%20(Alpha)"
-    },
-    {
-      "id": "8d2cf74dce8c",
-      "title": "AWS Account Management now supports self-service account reopening",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-account-management-self-service-reopening/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T00:49:00.000Z"
-    },
-    {
-      "id": "16dfdda4f29a",
-      "title": "Amazon S3 Tables now support writing rows directly into Apache Iceberg tables in 9 additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-s3-tables-direct-streaming-ingestion-additional-regions/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-22T20:00:00.000Z"
-    },
-    {
-      "id": "b6ab6486383a",
-      "title": "Amazon Cognito now supports shared managed login branding",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/cognito-shared-branding/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-22T19:00:00.000Z"
-    },
-    {
-      "id": "e16a47373dc3",
-      "title": "Kubernetes v1.38: Seccomp profiles from OCI registries (alpha)",
-      "url": "https://kubernetes.io/blog/2026/12/22/kubernetes-v1-38-seccomp-profiles-from-oci-registries-alpha/",
-      "source": "Kubernetes Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-22T18:30:00.000Z"
     },
     {
       "id": "6ef4bd405626",
@@ -214,15 +249,6 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
     },
     {
-      "id": "f96e431f70db",
-      "title": "Coding agents are giving everyone decision fatigue",
-      "url": "https://stackoverflow.blog/2026/12/22/coding-agents-are-giving-everyone-decision-fatigue/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-22T15:14:37.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/b68262988e3144def869d06ea659851286e4ffda-12000x6300.jpg?w=1200&h=630&auto=format"
-    },
-    {
       "id": "0a47cdf6af7d",
       "title": "This Week in Spring - December 22nd, 2026",
       "url": "https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026",
@@ -230,14 +256,6 @@
       "category": "backend",
       "publishedAt": "2026-12-22T00:00:00.000Z",
       "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
-      "id": "7affbb276cc6",
-      "title": "Kubernetes v1.38: kubectl user preferences (kuberc) are now stable",
-      "url": "https://kubernetes.io/blog/2026/12/21/kubernetes-v1-38-kubectl-kuberc-stable/",
-      "source": "Kubernetes Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-21T18:30:00.000Z"
     },
     {
       "id": "db3041f91433",
@@ -294,6 +312,33 @@
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.4.0%20(Alpha)"
     },
     {
+      "id": "e92f8f9a3279",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+    },
+    {
+      "id": "7eadef5e2364",
+      "title": "Introducing Kotlin Long-Term Security Support",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-16T07:37:43.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
+    },
+    {
+      "id": "9dadb4b994bc",
+      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+      "source": "Angular Blog",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T15:01:06.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
+    },
+    {
       "id": "832ffc49d85c",
       "title": "Node.js 26.15.1 (LTS)",
       "url": "https://nodejs.org/en/blog/release/v26.15.1",
@@ -348,33 +393,6 @@
       "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
     },
     {
-      "id": "7eadef5e2364",
-      "title": "Introducing Kotlin Long-Term Security Support",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-16T07:37:43.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
-    },
-    {
-      "id": "9dadb4b994bc",
-      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
-      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T15:01:06.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
-    },
-    {
-      "id": "c4d58e0848d0",
-      "title": "Scaling React Native Binary Downloads with a Maven Proxy",
-      "url": "https://reactnative.dev/blog/2026/12/10/scaling-react-native-binary-downloads",
-      "source": "React Native",
-      "category": "mobile",
-      "publishedAt": "2026-12-10T00:00:00.000Z",
-      "imageUrl": "https://reactnative.dev/blog/assets/maven-proxy-npm-downloads.svg"
-    },
-    {
       "id": "16ac8d8e24f6",
       "title": "Remixable Scrollytelling With Animation Timelines",
       "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
@@ -409,24 +427,6 @@
       "category": "frontend",
       "publishedAt": "2026-12-15T14:50:05.000Z",
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
-    },
-    {
-      "id": "8ed5142a8144",
-      "title": "Debugging Mobile Applications On Real Devices",
-      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
-    },
-    {
-      "id": "b009524e7370",
-      "title": "Announcing TypeScript 7.1 RC",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1-rc/",
-      "source": "TypeScript DevBlog",
-      "category": "languages",
-      "publishedAt": "2026-12-04T18:47:44.000Z",
-      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-rc-wall-compare-1.png"
     }
   ]
 }
