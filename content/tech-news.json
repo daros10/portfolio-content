@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T16:57:32.559Z",
+  "generatedAt": "2026-12-25T16:57:34.987Z",
   "items": [
     {
       "id": "004b0485ead9",
@@ -146,22 +146,47 @@
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
     },
     {
-      "id": "6bce76f2428a",
-      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
-      "source": "Google AI Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-18T16:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/EOY_Wrap_up_hero.max-600x600.format-webp.webp"
+      "id": "d901e4d6cc1e",
+      "title": "Pitch: Opt-in --fail-on-empty / --error-on-no-tests flag for swift test --filter",
+      "url": "https://forums.swift.org/t/pitch-opt-in-fail-on-empty-error-on-no-tests-flag-for-swift-test-filter/91974",
+      "source": "Swift Forums",
+      "category": "languages",
+      "publishedAt": "2026-12-25T07:44:35.000Z",
+      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
     },
     {
-      "id": "d1a6eb4bb33e",
-      "title": "Announcing TypeScript 7.1",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-      "source": "TypeScript DevBlog",
-      "category": "languages",
-      "publishedAt": "2026-12-17T21:19:39.000Z",
-      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-stable-wall-compare-dark-1.png"
+      "id": "0f864fa1003f",
+      "title": "A Markdown file isn’t a guardrail",
+      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-25T05:40:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+    },
+    {
+      "id": "90ae4333364a",
+      "title": "Amazon EC2 M8a instances now available in the Europe (London) Region",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ec2-m8a-europe-london/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-24T18:09:00.000Z"
+    },
+    {
+      "id": "31c72d76386b",
+      "title": "Agents on a leash: Agentic AI remains mostly single-agent and monitored at work",
+      "url": "https://stackoverflow.blog/2026/12/24/agents-on-a-leash-agentic-ai-remains-mostly-monitored-at-work/",
+      "source": "Stack Overflow Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-24T16:20:18.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7b0a0d225d84c8f46d24e1c8719b7f6b50948f8e-2400x1260.png?w=1200&h=630&auto=format"
+    },
+    {
+      "id": "ee294d709a92",
+      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-24T08:30:00.000Z"
     },
     {
       "id": "c4a69e1d3c43",
@@ -198,28 +223,12 @@
       "publishedAt": "2026-12-23T21:59:06.000Z"
     },
     {
-      "id": "642f025d0ac0",
-      "title": "Upgrade Bring Your Own License (BYOL) WorkSpaces in place",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/upgrade-windows-11-byol-workspaces/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T20:37:00.000Z"
-    },
-    {
       "id": "8c02d1a84fe6",
       "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
       "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
       "source": "Kubernetes Blog",
       "category": "cloud",
       "publishedAt": "2026-12-23T18:30:00.000Z"
-    },
-    {
-      "id": "097a052ee909",
-      "title": "New AWS experience now places builders in four additional AWS Regions",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-experience-four-new-regions/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T18:11:00.000Z"
     },
     {
       "id": "2dff1ca93686",
@@ -238,15 +247,6 @@
       "category": "tools",
       "publishedAt": "2026-12-22T17:00:00.000Z",
       "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
-    },
-    {
-      "id": "8feeed9a1fde",
-      "title": "What’s !important Newsletter #24",
-      "url": "https://css-tricks.com/newsletter/whats-important-24/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-22T15:29:10.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
     },
     {
       "id": "0a47cdf6af7d",
@@ -274,6 +274,33 @@
       "category": "tools",
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "imageUrl": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
+    },
+    {
+      "id": "d1a6eb4bb33e",
+      "title": "Announcing TypeScript 7.1",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "source": "TypeScript DevBlog",
+      "category": "languages",
+      "publishedAt": "2026-12-17T21:19:39.000Z",
+      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-stable-wall-compare-dark-1.png"
+    },
+    {
+      "id": "e92f8f9a3279",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+    },
+    {
+      "id": "7eadef5e2364",
+      "title": "Introducing Kotlin Long-Term Security Support",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-16T07:37:43.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
     },
     {
       "id": "cbd068f0c0d7",
@@ -310,33 +337,6 @@
       "category": "backend",
       "publishedAt": "2026-12-17T17:29:37.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.4.0%20(Alpha)"
-    },
-    {
-      "id": "e92f8f9a3279",
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
-    },
-    {
-      "id": "7eadef5e2364",
-      "title": "Introducing Kotlin Long-Term Security Support",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-16T07:37:43.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
-    },
-    {
-      "id": "9dadb4b994bc",
-      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
-      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T15:01:06.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
     },
     {
       "id": "832ffc49d85c",
@@ -393,15 +393,6 @@
       "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
     },
     {
-      "id": "16ac8d8e24f6",
-      "title": "Remixable Scrollytelling With Animation Timelines",
-      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-16T15:12:41.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png"
-    },
-    {
       "id": "23b95b622f58",
       "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
       "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
@@ -420,13 +411,22 @@
       "imageUrl": "https://developer.android.com/static/blog/assets/04_Blog_Strapi_Banner_V6_cb105d2df4_ZY7RB9.webp"
     },
     {
-      "id": "36c8416f42f8",
-      "title": "frame-sizing",
-      "url": "https://css-tricks.com/almanac/properties/f/frame-sizing/",
-      "source": "CSS-Tricks",
+      "id": "8ed5142a8144",
+      "title": "Debugging Mobile Applications On Real Devices",
+      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
+      "source": "Smashing Magazine",
       "category": "frontend",
-      "publishedAt": "2026-12-15T14:50:05.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/11/css-tricks-gradient-logo-default.webp"
+      "publishedAt": "2026-12-15T10:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
+    },
+    {
+      "id": "62559889faa9",
+      "title": "What's new in WebGPU (Chrome 157-160)",
+      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
+      "source": "Chrome Developers",
+      "category": "frontend",
+      "publishedAt": "2026-12-15T08:00:00.000Z",
+      "imageUrl": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png"
     }
   ]
 }
