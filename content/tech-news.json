@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T16:57:34.987Z",
+  "generatedAt": "2026-12-26T15:58:26.350Z",
   "items": [
     {
       "id": "004b0485ead9",
@@ -119,31 +119,13 @@
       "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg"
     },
     {
-      "id": "553b4a6b4031",
-      "title": "Generative Recommendation at Netflix with Semantic IDs",
-      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
-      "category": "tools",
-      "publishedAt": "2026-12-19T11:16:31.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*1M8jOLbOfP4tG3IfWwV1GQ.png"
-    },
-    {
-      "id": "51792dbb7157",
-      "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
-      "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner/",
-      "source": "Google Cloud Blog",
+      "id": "2a003abdaced",
+      "title": "AI is becoming a second brain at the expense of your first one",
+      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
+      "source": "Stack Overflow Blog",
       "category": "ai",
-      "publishedAt": "2026-12-18T21:30:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/original_images/image1_QfCQ5MT.gif"
-    },
-    {
-      "id": "7d7079a0abaf",
-      "title": "Dive into agentic coding",
-      "url": "https://developer.apple.com/news/?id=35iax50x",
-      "source": "Apple Developer",
-      "category": "mobile",
-      "publishedAt": "2026-12-18T20:00:07.000Z",
-      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
+      "publishedAt": "2026-12-25T15:00:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/763e9ddab1a6413e98e7d9defdde76ad848f9a6b-12000x6300.jpg?w=1200&h=630&auto=format"
     },
     {
       "id": "d901e4d6cc1e",
@@ -162,6 +144,15 @@
       "category": "tools",
       "publishedAt": "2026-12-25T05:40:00.000Z",
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+    },
+    {
+      "id": "f95efa2fb7d3",
+      "title": "A Bootiful Podcast: Circle CI SVP Randy Shoup",
+      "url": "https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
       "id": "90ae4333364a",
@@ -215,14 +206,6 @@
       "publishedAt": "2026-12-23T22:23:00.000Z"
     },
     {
-      "id": "766948942118",
-      "title": "“It builds” is not “it's trustworthy”",
-      "url": "https://stackoverflow.blog/2026/12/23/it-builds-is-not-it-s-trustworthy/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-23T21:59:06.000Z"
-    },
-    {
       "id": "8c02d1a84fe6",
       "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
       "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
@@ -247,6 +230,15 @@
       "category": "tools",
       "publishedAt": "2026-12-22T17:00:00.000Z",
       "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
+    },
+    {
+      "id": "8feeed9a1fde",
+      "title": "What’s !important Newsletter #24",
+      "url": "https://css-tricks.com/newsletter/whats-important-24/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-22T15:29:10.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
     },
     {
       "id": "0a47cdf6af7d",
@@ -274,6 +266,24 @@
       "category": "tools",
       "publishedAt": "2026-12-21T16:00:00.000Z",
       "imageUrl": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
+    },
+    {
+      "id": "553b4a6b4031",
+      "title": "Generative Recommendation at Netflix with Semantic IDs",
+      "url": "https://netflixtechblog.com/generative-recommendation-at-netflix-with-semantic-ids-8626c8d802f4?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
+      "category": "tools",
+      "publishedAt": "2026-12-19T11:16:31.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*1M8jOLbOfP4tG3IfWwV1GQ.png"
+    },
+    {
+      "id": "7d7079a0abaf",
+      "title": "Dive into agentic coding",
+      "url": "https://developer.apple.com/news/?id=35iax50x",
+      "source": "Apple Developer",
+      "category": "mobile",
+      "publishedAt": "2026-12-18T20:00:07.000Z",
+      "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
     },
     {
       "id": "d1a6eb4bb33e",
@@ -393,6 +403,15 @@
       "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
     },
     {
+      "id": "16ac8d8e24f6",
+      "title": "Remixable Scrollytelling With Animation Timelines",
+      "url": "https://css-tricks.com/scrollytelling-css-animation-timelines/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-16T15:12:41.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/scrollytwelling-remix.png"
+    },
+    {
       "id": "23b95b622f58",
       "title": "Chrome Web Store updates: API v2 expansion, dark mode, Editors' choice, and more",
       "url": "https://developer.chrome.com/blog/cws-updates-dec-2026?hl=en",
@@ -409,24 +428,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "imageUrl": "https://developer.android.com/static/blog/assets/04_Blog_Strapi_Banner_V6_cb105d2df4_ZY7RB9.webp"
-    },
-    {
-      "id": "8ed5142a8144",
-      "title": "Debugging Mobile Applications On Real Devices",
-      "url": "https://smashingmagazine.com/2026/12/debugging-mobile-applications-real-devices/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-15T10:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/debugging-mobile-applications-real-devices/debugging-mobile-applications-real-devices.jpg"
-    },
-    {
-      "id": "62559889faa9",
-      "title": "What's new in WebGPU (Chrome 157-160)",
-      "url": "https://developer.chrome.com/blog/new-in-webgpu-157-160?hl=en",
-      "source": "Chrome Developers",
-      "category": "frontend",
-      "publishedAt": "2026-12-15T08:00:00.000Z",
-      "imageUrl": "https://developer.chrome.com/static/blog/new-in-webgpu-157-160/image/new-in-webgpu-157-160.png"
     }
   ]
 }
