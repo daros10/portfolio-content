@@ -1,14 +1,41 @@
 {
-  "generatedAt": "2026-12-27T16:44:45.045Z",
+  "generatedAt": "2026-12-28T20:30:07.787Z",
   "items": [
     {
-      "id": "0f1ee0be9447",
-      "title": "Dedicated cryptanalysis safeguards for Gemini",
-      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
-      "source": "DeepMind",
+      "id": "1bf85f75fe23",
+      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+      "url": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
       "category": "ai",
-      "publishedAt": "2026-12-27T14:50:31.000Z",
-      "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
+      "publishedAt": "2026-12-28T16:47:45.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*_v3FAo4-9mzPW4jx2v6BKA.gif"
+    },
+    {
+      "id": "1710eb37c656",
+      "title": "6 ways to stick to your 2027 resolutions with Search",
+      "url": "https://blog.google/products-and-platforms/products/search/new-years-resolutions-tips-2027/",
+      "source": "Google AI Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/2027_hero.max-600x600.format-webp.webp"
+    },
+    {
+      "id": "fd9c32f41659",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png"
+    },
+    {
+      "id": "5d56d8631455",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "url": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+      "source": "Google Cloud Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/header_1.max-600x600.png"
     },
     {
       "id": "004b0485ead9",
@@ -65,15 +92,6 @@
       "imageUrl": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
     },
     {
-      "id": "05b4320b4b5f",
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "source": "DeepMind",
-      "category": "ai",
-      "publishedAt": "2026-12-22T14:02:46.000Z",
-      "imageUrl": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo"
-    },
-    {
       "id": "5c6eb5b97935",
       "title": "Designing AI Recommendations Users Can Own",
       "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
@@ -83,49 +101,29 @@
       "imageUrl": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/1-p1-recommendation-two-ways.jpg"
     },
     {
-      "id": "27987d8078b7",
-      "title": "Building a Real-Time Ads Entity Graph",
-      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
-      "source": "Netflix Tech",
-      "category": "tools",
-      "publishedAt": "2026-12-21T18:20:37.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png"
-    },
-    {
-      "id": "626e19218a68",
-      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
-      "url": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
-      "source": "Google Cloud Blog",
+      "id": "febfa3155aac",
+      "title": "AWS IoT Core now supports P-384 server certificates for custom domains",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iot-core-p384-custom-domain/",
+      "source": "AWS",
       "category": "cloud",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cloud_CISO_Perspectives_header_4_Blue.max-600x600.png"
+      "publishedAt": "2026-12-28T18:31:00.000Z"
     },
     {
-      "id": "ba722fd91068",
-      "title": "What’s new in AI infrastructure and orchestration in December",
-      "url": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
-      "source": "Google Cloud Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-21T17:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_in_AI_infrastructure.max-600x600.jpg"
+      "id": "4c42898c9a12",
+      "title": "AWS Quick brings Flows automation, research, upgraded agents, and a new web experience to AWS GovCloud (US-West)",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-quick-flows-govcloud-west/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-28T15:00:00.000Z"
     },
     {
-      "id": "b2314f97e658",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "source": "Google AI Blog",
+      "id": "0ffa5ea050a7",
+      "title": "Is that allowed? Authentication and authorization in Model Context Protocol",
+      "url": "https://stackoverflow.blog/2026/12/28/is-that-allowed-authentication-and-authorization-in-model-context-protocol/",
+      "source": "Stack Overflow Blog",
       "category": "ai",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "imageUrl": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-.max-600x600.format-webp.webp"
-    },
-    {
-      "id": "d7cda078fcd9",
-      "title": "GPT-Ada joins 6.3 Astra in Microsoft Foundry: Frontier intelligence for the world’s hardest problems, from the cloud customers trust",
-      "url": "https://azure.microsoft.com/en-us/blog/gpt-ada-joins-6-3-astra-in-microsoft-foundry-frontier-intelligence-for-the-worlds-hardest-problems-from-the-cloud-customers-trust/",
-      "source": "Azure",
-      "category": "ai",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "imageUrl": "https://azure.microsoft.com/en-us/blog/wp-content/uploads/2026/10/Azure-DataPlatform-Dark-1-scaled.jpg"
+      "publishedAt": "2026-12-28T15:00:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/d58aa70297f6b0073c30d4cc86d239114b86a423-12000x6300.jpg?w=1200&h=630&auto=format"
     },
     {
       "id": "2a003abdaced",
@@ -172,14 +170,6 @@
       "publishedAt": "2026-12-24T18:09:00.000Z"
     },
     {
-      "id": "ee294d709a92",
-      "title": "Amazon RDS now supports the latest Cumulative Update and GDR updates for Microsoft SQL Server",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-supports-latest-cumulative-update-gdr-microsoft-sql-server/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-24T08:30:00.000Z"
-    },
-    {
       "id": "c4a69e1d3c43",
       "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
       "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
@@ -198,14 +188,6 @@
       "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
     },
     {
-      "id": "918198f1baf4",
-      "title": "Amazon ECS Service Connect now supports FIPS mode for service-to-service communication",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/ecs-service-connect-fipsmode/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-23T22:23:00.000Z"
-    },
-    {
       "id": "8c02d1a84fe6",
       "title": "Kubernetes v1.38: Per-Pod PID Limits in Alpha",
       "url": "https://kubernetes.io/blog/2026/12/23/kubernetes-v1-38-per-pod-pid-limits/",
@@ -221,6 +203,24 @@
       "category": "backend",
       "publishedAt": "2026-12-23T16:19:39.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.5.0%20(Alpha)"
+    },
+    {
+      "id": "47c8b3394061",
+      "title": "Animating worlds",
+      "url": "https://openai.com/index/animating-worlds",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&amp;h=900&amp;fit=fill"
+    },
+    {
+      "id": "11af01232ac1",
+      "title": "A Sonnet for Another Machine",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "source": "OpenAI",
+      "category": "ai",
+      "publishedAt": "2026-12-23T00:00:00.000Z",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill"
     },
     {
       "id": "6ef4bd405626",
@@ -250,22 +250,13 @@
       "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
-      "id": "db3041f91433",
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "source": "GitHub Blog",
+      "id": "27987d8078b7",
+      "title": "Building a Real-Time Ads Entity Graph",
+      "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+      "source": "Netflix Tech",
       "category": "tools",
-      "publishedAt": "2026-12-21T17:30:16.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
-    },
-    {
-      "id": "5ee45df49d7e",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "source": "GitHub Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png"
+      "publishedAt": "2026-12-21T18:20:37.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png"
     },
     {
       "id": "553b4a6b4031",
@@ -311,6 +302,15 @@
       "category": "languages",
       "publishedAt": "2026-12-16T07:37:43.000Z",
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
+    },
+    {
+      "id": "db3041f91433",
+      "title": "Highlights from Git 2.98",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "source": "GitHub Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-21T17:30:16.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
     },
     {
       "id": "cbd068f0c0d7",
