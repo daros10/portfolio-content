@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T20:30:07.787Z",
+  "generatedAt": "2026-12-29T17:38:32.640Z",
   "items": [
     {
       "id": "1bf85f75fe23",
@@ -36,6 +36,15 @@
       "category": "cloud",
       "publishedAt": "2026-12-28T08:00:00.000Z",
       "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/header_1.max-600x600.png"
+    },
+    {
+      "id": "0f1ee0be9447",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "source": "DeepMind",
+      "category": "ai",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
     },
     {
       "id": "004b0485ead9",
@@ -83,22 +92,49 @@
       "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png"
     },
     {
-      "id": "dbd5e947011a",
-      "title": "What if your data analytics agent can learn in between requests?",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-22T16:00:00.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png"
+      "id": "151ecae523cf",
+      "title": "Securing Android's network connections for the quantum era",
+      "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+      "source": "Android Developers",
+      "category": "mobile",
+      "publishedAt": "2026-12-29T16:14:07.577Z",
+      "imageUrl": "https://developer.android.com/static/blog/assets/Strapi_12_28_26_1_c4a6059682_GxRNt.webp"
     },
     {
-      "id": "5c6eb5b97935",
-      "title": "Designing AI Recommendations Users Can Own",
-      "url": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/",
-      "source": "Smashing Magazine",
+      "id": "50f336f457de",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "source": "GitHub Blog",
       "category": "ai",
-      "publishedAt": "2026-12-22T13:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/designing-ai-recommendations-users-can-own/1-p1-recommendation-two-ways.jpg"
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "imageUrl": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png"
+    },
+    {
+      "id": "275d61a909d6",
+      "title": "The results of the 2026 Developer Survey are here!",
+      "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/38cc717508afa8cc3a85ac3a849aea2e8baf53e2-1200x627.png?rect=3,0,1194,627&w=1200&h=630&auto=format"
+    },
+    {
+      "id": "d175bf9d3d24",
+      "title": "Manual Vs. Automated Accessibility Testing: Where Each One Failed Me",
+      "url": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-29T10:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"
+    },
+    {
+      "id": "f861cb3fceea",
+      "title": "What about Bob? The coding agent with governance baked in",
+      "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+      "source": "Stack Overflow Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-29T05:40:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
       "id": "febfa3155aac",
@@ -126,15 +162,6 @@
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/d58aa70297f6b0073c30d4cc86d239114b86a423-12000x6300.jpg?w=1200&h=630&auto=format"
     },
     {
-      "id": "2a003abdaced",
-      "title": "AI is becoming a second brain at the expense of your first one",
-      "url": "https://stackoverflow.blog/2026/12/25/ai-is-becoming-a-second-brain-at-the-expense-of-your-first-one/",
-      "source": "Stack Overflow Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-25T15:00:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/763e9ddab1a6413e98e7d9defdde76ad848f9a6b-12000x6300.jpg?w=1200&h=630&auto=format"
-    },
-    {
       "id": "d901e4d6cc1e",
       "title": "Pitch: Opt-in --fail-on-empty / --error-on-no-tests flag for swift test --filter",
       "url": "https://forums.swift.org/t/pitch-opt-in-fail-on-empty-error-on-no-tests-flag-for-swift-test-filter/91974",
@@ -142,15 +169,6 @@
       "category": "languages",
       "publishedAt": "2026-12-25T07:44:35.000Z",
       "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
-    },
-    {
-      "id": "0f864fa1003f",
-      "title": "A Markdown file isn’t a guardrail",
-      "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-25T05:40:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
     },
     {
       "id": "f95efa2fb7d3",
@@ -223,33 +241,6 @@
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5ruko0SDpbkDiAsQYB0iiu/9c0b3b6b1b53eaf3e156c00574593ecb/option-1-peach-violet-share-a-sonnet-for-another-machine.png?w=1600&amp;h=900&amp;fit=fill"
     },
     {
-      "id": "6ef4bd405626",
-      "title": "My 2026 in Agents",
-      "url": "https://www.docker.com/blog/my-2026-in-agents/",
-      "source": "Docker Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-22T17:00:00.000Z",
-      "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
-    },
-    {
-      "id": "8feeed9a1fde",
-      "title": "What’s !important Newsletter #24",
-      "url": "https://css-tricks.com/newsletter/whats-important-24/",
-      "source": "CSS-Tricks",
-      "category": "frontend",
-      "publishedAt": "2026-12-22T15:29:10.000Z",
-      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
-    },
-    {
-      "id": "0a47cdf6af7d",
-      "title": "This Week in Spring - December 22nd, 2026",
-      "url": "https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
       "id": "27987d8078b7",
       "title": "Building a Real-Time Ads Entity Graph",
       "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
@@ -304,13 +295,31 @@
       "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
     },
     {
-      "id": "db3041f91433",
-      "title": "Highlights from Git 2.98",
-      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
-      "source": "GitHub Blog",
+      "id": "6ef4bd405626",
+      "title": "My 2026 in Agents",
+      "url": "https://www.docker.com/blog/my-2026-in-agents/",
+      "source": "Docker Blog",
       "category": "tools",
-      "publishedAt": "2026-12-21T17:30:16.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png"
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "imageUrl": "https://www.docker.com/app/uploads/brand/social/docker-og-default.png"
+    },
+    {
+      "id": "8feeed9a1fde",
+      "title": "What’s !important Newsletter #24",
+      "url": "https://css-tricks.com/newsletter/whats-important-24/",
+      "source": "CSS-Tricks",
+      "category": "frontend",
+      "publishedAt": "2026-12-22T15:29:10.000Z",
+      "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
+    },
+    {
+      "id": "0a47cdf6af7d",
+      "title": "This Week in Spring - December 22nd, 2026",
+      "url": "https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
       "id": "cbd068f0c0d7",
@@ -419,15 +428,6 @@
       "category": "frontend",
       "publishedAt": "2026-12-16T08:00:00.000Z",
       "imageUrl": "https://developer.chrome.com/static/blog/cws-updates-dec-2026/image/thumbnail.png"
-    },
-    {
-      "id": "d5e23f86e9db",
-      "title": "Notes from Google Play 2026: Broader reach, smarter tools, lasting growth",
-      "url": "https://developer.android.com/blog/posts/notes-from-google-play-2026",
-      "source": "Android Developers",
-      "category": "mobile",
-      "publishedAt": "2026-12-16T00:00:00.000Z",
-      "imageUrl": "https://developer.android.com/static/blog/assets/04_Blog_Strapi_Banner_V6_cb105d2df4_ZY7RB9.webp"
     }
   ]
 }
