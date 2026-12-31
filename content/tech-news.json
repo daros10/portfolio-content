@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T20:37:07.562Z",
+  "generatedAt": "2026-12-31T17:38:28.479Z",
   "items": [
     {
       "id": "5cf3397799ac",
@@ -74,6 +74,15 @@
       "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
     },
     {
+      "id": "e3bfef1a73a1",
+      "title": "What's new in Astro - December 2026",
+      "url": "https://astro.build/blog/whats-new-december-2026/",
+      "source": "Astro Blog",
+      "category": "frontend",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "imageUrl": "https://astro.build/_astro/og.DO42NQOe.webp"
+    },
+    {
       "id": "edee93f30c08",
       "title": "Coding agents, automation, and Git under the hood: Top blog posts of 2026",
       "url": "https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/",
@@ -90,6 +99,15 @@
       "category": "ai",
       "publishedAt": "2026-12-30T15:00:00.000Z",
       "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7743f41e5318616af0c6940a0cbcaa8534a4f7a0-12000x6300.jpg?w=1200&h=630&auto=format"
+    },
+    {
+      "id": "1205a1aa9126",
+      "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
+      "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
+      "source": "Node.js Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-30T14:00:15.000Z",
+      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.6.0%20(Alpha)"
     },
     {
       "id": "b8cdc5cad085",
@@ -160,6 +178,15 @@
       "imageUrl": "https://files.smashing.media/articles/manual-vs-automated-accessibility-testing/manual-vs-automated-accessibility-testing.jpg"
     },
     {
+      "id": "8c66460ef7a8",
+      "title": "This Year in Spring - December 29th, 2026",
+      "url": "https://spring.io/blog/2026/12/29/this-year-in-spring-december-29th-2026",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-29T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
       "id": "d901e4d6cc1e",
       "title": "Pitch: Opt-in --fail-on-empty / --error-on-no-tests flag for swift test --filter",
       "url": "https://forums.swift.org/t/pitch-opt-in-fail-on-empty-error-on-no-tests-flag-for-swift-test-filter/91974",
@@ -176,24 +203,6 @@
       "category": "backend",
       "publishedAt": "2026-12-25T00:00:00.000Z",
       "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
-      "id": "c4a69e1d3c43",
-      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
-      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
-      "id": "9647fb78edb3",
-      "title": "Announcing Rust 1.101.0",
-      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
-      "source": "Rust Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
-      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
     },
     {
       "id": "004b0485ead9",
@@ -277,13 +286,22 @@
       "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-stable-wall-compare-dark-1.png"
     },
     {
-      "id": "e92f8f9a3279",
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+      "id": "c4a69e1d3c43",
+      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
+      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "source": "Spring Blog",
+      "category": "backend",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "9647fb78edb3",
+      "title": "Announcing Rust 1.101.0",
+      "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+      "source": "Rust Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
     },
     {
       "id": "2dff1ca93686",
@@ -313,15 +331,6 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
     },
     {
-      "id": "0a47cdf6af7d",
-      "title": "This Week in Spring - December 22nd, 2026",
-      "url": "https://spring.io/blog/2026/12/22/this-week-in-spring-december-22nd-2026",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-22T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
       "id": "cbd068f0c0d7",
       "title": "That App Idea You’ve Been Putting Off?",
       "url": "https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/",
@@ -349,6 +358,33 @@
       "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
     },
     {
+      "id": "e92f8f9a3279",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+    },
+    {
+      "id": "7eadef5e2364",
+      "title": "Introducing Kotlin Long-Term Security Support",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-16T07:37:43.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
+    },
+    {
+      "id": "9dadb4b994bc",
+      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
+      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
+      "source": "Angular Blog",
+      "category": "frontend",
+      "publishedAt": "2026-12-11T15:01:06.000Z",
+      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
+    },
+    {
       "id": "c8fbce3971d8",
       "title": "Node.js 27.0.0-alpha.0.4.0 (Alpha)",
       "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.4.0",
@@ -356,15 +392,6 @@
       "category": "backend",
       "publishedAt": "2026-12-17T17:29:37.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.4.0%20(Alpha)"
-    },
-    {
-      "id": "832ffc49d85c",
-      "title": "Node.js 26.15.1 (LTS)",
-      "url": "https://nodejs.org/en/blog/release/v26.15.1",
-      "source": "Node.js Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-17T15:18:49.000Z",
-      "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2026.15.1%20(LTS)"
     },
     {
       "id": "307e685b195c",
@@ -401,33 +428,6 @@
       "category": "languages",
       "publishedAt": "2026-12-17T00:00:00.000Z",
       "imageUrl": "https://www.rust-lang.org/static/images/rust-social-wide.jpg"
-    },
-    {
-      "id": "d60b3a249589",
-      "title": "Go, 256-bit ECC, and Post-Quantum Cryptography",
-      "url": "https://go.dev/blog/go-256ecc-pqc",
-      "source": "Go Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "imageUrl": "https://go.dev/doc/gopher/runningsquare.jpg"
-    },
-    {
-      "id": "7eadef5e2364",
-      "title": "Introducing Kotlin Long-Term Security Support",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-16T07:37:43.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
-    },
-    {
-      "id": "9dadb4b994bc",
-      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
-      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T15:01:06.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
     }
   ]
 }
