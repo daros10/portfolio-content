@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T17:38:28.479Z",
+  "generatedAt": "2027-01-01T17:51:03.575Z",
   "items": [
     {
       "id": "5cf3397799ac",
@@ -74,6 +74,49 @@
       "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo"
     },
     {
+      "id": "8f23739cf56e",
+      "title": "No Dumb Questions: What is an MCP server and why do I care?",
+      "url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2027-01-01T15:00:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/ae8b9dd32c5a368a257db84511bd476977ceea44-12000x6300.jpg?w=1200&h=630&auto=format"
+    },
+    {
+      "id": "cd0331a3b5bf",
+      "title": "Engineering coffee orders over GraphQL",
+      "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+      "source": "Stack Overflow Blog",
+      "category": "tools",
+      "publishedAt": "2027-01-01T05:40:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/e35a0c5eb319e7928c9ac0a2c2c782d29e644876-3120x1640.png?rect=0,1,3120,1638&w=1200&h=630&auto=format"
+    },
+    {
+      "id": "0da94342a4f1",
+      "title": "Amazon Connect Customer now supports proficiency levels from 0 to 10",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-proficiency-0-to-10/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-31T19:46:00.000Z"
+    },
+    {
+      "id": "4efc5e008726",
+      "title": "Kubernetes v1.38: Reporting Node Drain Progress",
+      "url": "https://kubernetes.io/blog/2026/12/31/kubernetes-v1-38-kubectl-drain-node-conditions/",
+      "source": "Kubernetes Blog",
+      "category": "cloud",
+      "publishedAt": "2026-12-31T18:30:00.000Z"
+    },
+    {
+      "id": "98896127d5fd",
+      "title": "Why demand for code is infinite: How AI creates more developer jobs",
+      "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+      "source": "Stack Overflow Blog",
+      "category": "ai",
+      "publishedAt": "2026-12-31T15:00:00.000Z",
+      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/75108fd2f0afdc63b395d7e7370d5642f8b36df8-12000x6300.jpg?w=1200&h=630&auto=format"
+    },
+    {
       "id": "e3bfef1a73a1",
       "title": "What's new in Astro - December 2026",
       "url": "https://astro.build/blog/whats-new-december-2026/",
@@ -81,6 +124,23 @@
       "category": "frontend",
       "publishedAt": "2026-12-31T00:00:00.000Z",
       "imageUrl": "https://astro.build/_astro/og.DO42NQOe.webp"
+    },
+    {
+      "id": "2bfb40794118",
+      "title": "A Bootiful Podcast: JetBrains' Sebastian Aigner on Kotlin Compose Multiplatform",
+      "url": "https://spring.io/blog/2026/12/31/a-bootiful-podcast-sebastian-aignar",
+      "source": "Spring Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "imageUrl": "https://spring.io/img/og-spring.png"
+    },
+    {
+      "id": "9ce7fffcc0f5",
+      "title": "Kimi K3.2 Flash now available on Amazon Bedrock",
+      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/kimi-k3-2-flash-available-amazon-bedrock/",
+      "source": "AWS",
+      "category": "cloud",
+      "publishedAt": "2026-12-30T20:33:00.000Z"
     },
     {
       "id": "edee93f30c08",
@@ -92,15 +152,6 @@
       "imageUrl": "https://blog.github.com/media/blog/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/header.png"
     },
     {
-      "id": "b758da331811",
-      "title": "Building shared coding guidelines for AI (and people too)",
-      "url": "https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/",
-      "source": "Stack Overflow Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-30T15:00:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/7743f41e5318616af0c6940a0cbcaa8534a4f7a0-12000x6300.jpg?w=1200&h=630&auto=format"
-    },
-    {
       "id": "1205a1aa9126",
       "title": "Node.js 27.0.0-alpha.0.6.0 (Alpha)",
       "url": "https://nodejs.org/en/blog/release/v27.0.0-alpha.0.6.0",
@@ -108,6 +159,15 @@
       "category": "backend",
       "publishedAt": "2026-12-30T14:00:15.000Z",
       "imageUrl": "https://nodejs.org/en/next-data/og/release/Node.js%20%E2%80%94%20Node.js%2027.0.0-alpha.0.6.0%20(Alpha)"
+    },
+    {
+      "id": "5ad9c8e16bd3",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "url": "https://huggingface.co/blog/agentic-resource-discovery",
+      "source": "Hugging Face",
+      "category": "ai",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "imageUrl": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif"
     },
     {
       "id": "b8cdc5cad085",
@@ -126,22 +186,6 @@
       "publishedAt": "2026-12-29T18:30:00.000Z"
     },
     {
-      "id": "0db4830f39d2",
-      "title": "Amazon Connect Customer now lets you disable after contact work for individual agents",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-connect-disable-acw/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-29T18:00:00.000Z"
-    },
-    {
-      "id": "be78cfc9bc86",
-      "title": "Amazon WorkSpaces now supports Identity and Access Management (IAM) roles for WorkSpaces Personal",
-      "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-iam-roles-personal/",
-      "source": "AWS",
-      "category": "cloud",
-      "publishedAt": "2026-12-29T17:10:00.000Z"
-    },
-    {
       "id": "151ecae523cf",
       "title": "Securing Android's network connections for the quantum era",
       "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
@@ -149,24 +193,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-29T16:14:07.577Z",
       "imageUrl": "https://developer.android.com/static/blog/assets/Strapi_12_28_26_1_c4a6059682_GxRNt.webp"
-    },
-    {
-      "id": "50f336f457de",
-      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
-      "url": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
-      "source": "GitHub Blog",
-      "category": "ai",
-      "publishedAt": "2026-12-29T16:00:00.000Z",
-      "imageUrl": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png"
-    },
-    {
-      "id": "275d61a909d6",
-      "title": "The results of the 2026 Developer Survey are here!",
-      "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
-      "source": "Stack Overflow Blog",
-      "category": "tools",
-      "publishedAt": "2026-12-29T15:00:00.000Z",
-      "imageUrl": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/38cc717508afa8cc3a85ac3a849aea2e8baf53e2-1200x627.png?rect=3,0,1194,627&w=1200&h=630&auto=format"
     },
     {
       "id": "d175bf9d3d24",
@@ -184,24 +210,6 @@
       "source": "Spring Blog",
       "category": "backend",
       "publishedAt": "2026-12-29T00:00:00.000Z",
-      "imageUrl": "https://spring.io/img/og-spring.png"
-    },
-    {
-      "id": "d901e4d6cc1e",
-      "title": "Pitch: Opt-in --fail-on-empty / --error-on-no-tests flag for swift test --filter",
-      "url": "https://forums.swift.org/t/pitch-opt-in-fail-on-empty-error-on-no-tests-flag-for-swift-test-filter/91974",
-      "source": "Swift Forums",
-      "category": "languages",
-      "publishedAt": "2026-12-25T07:44:35.000Z",
-      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
-    },
-    {
-      "id": "f95efa2fb7d3",
-      "title": "A Bootiful Podcast: Circle CI SVP Randy Shoup",
-      "url": "https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup",
-      "source": "Spring Blog",
-      "category": "backend",
-      "publishedAt": "2026-12-25T00:00:00.000Z",
       "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
@@ -241,15 +249,6 @@
       "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png"
     },
     {
-      "id": "79405cc53c1a",
-      "title": "How we built UDP flood protection for Cloudflare Realtime",
-      "url": "https://blog.cloudflare.com/dos-protection-stun-turn/",
-      "source": "Cloudflare Blog",
-      "category": "cloud",
-      "publishedAt": "2026-12-22T18:28:16.000Z",
-      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png"
-    },
-    {
       "id": "27987d8078b7",
       "title": "Building a Real-Time Ads Entity Graph",
       "url": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
@@ -277,21 +276,21 @@
       "imageUrl": "https://devimages-cdn.apple.com/wwdc-services/articles/images/7CF4D042-00E0-4486-B2B2-CD68B28849E9/1024.png"
     },
     {
-      "id": "d1a6eb4bb33e",
-      "title": "Announcing TypeScript 7.1",
-      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
-      "source": "TypeScript DevBlog",
+      "id": "d901e4d6cc1e",
+      "title": "Pitch: Opt-in --fail-on-empty / --error-on-no-tests flag for swift test --filter",
+      "url": "https://forums.swift.org/t/pitch-opt-in-fail-on-empty-error-on-no-tests-flag-for-swift-test-filter/91974",
+      "source": "Swift Forums",
       "category": "languages",
-      "publishedAt": "2026-12-17T21:19:39.000Z",
-      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-stable-wall-compare-dark-1.png"
+      "publishedAt": "2026-12-25T07:44:35.000Z",
+      "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
     },
     {
-      "id": "c4a69e1d3c43",
-      "title": "Spring for Apache Kafka 4.2.1, 4.1.4, and 4.0.10 Available",
-      "url": "https://spring.io/blog/2026/12/24/spring-kafka-4",
+      "id": "f95efa2fb7d3",
+      "title": "A Bootiful Podcast: Circle CI SVP Randy Shoup",
+      "url": "https://spring.io/blog/2026/12/25/a-bootiful-podcast-randy-shoup",
       "source": "Spring Blog",
       "category": "backend",
-      "publishedAt": "2026-12-24T00:00:00.000Z",
+      "publishedAt": "2026-12-25T00:00:00.000Z",
       "imageUrl": "https://spring.io/img/og-spring.png"
     },
     {
@@ -331,6 +330,33 @@
       "imageUrl": "https://css-tricks.com/wp-content/uploads/2026/12/1.png"
     },
     {
+      "id": "d1a6eb4bb33e",
+      "title": "Announcing TypeScript 7.1",
+      "url": "https://devblogs.microsoft.com/typescript/announcing-typescript-7-1/",
+      "source": "TypeScript DevBlog",
+      "category": "languages",
+      "publishedAt": "2026-12-17T21:19:39.000Z",
+      "imageUrl": "https://devblogs.microsoft.com/typescript/wp-content/uploads/sites/11/2026/12/ts71-stable-wall-compare-dark-1.png"
+    },
+    {
+      "id": "e92f8f9a3279",
+      "title": "The Accessibility Debt Of Vibe Coding",
+      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
+      "source": "Smashing Magazine",
+      "category": "frontend",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
+    },
+    {
+      "id": "7eadef5e2364",
+      "title": "Introducing Kotlin Long-Term Security Support",
+      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
+      "source": "Kotlin Blog",
+      "category": "languages",
+      "publishedAt": "2026-12-16T07:37:43.000Z",
+      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
+    },
+    {
       "id": "cbd068f0c0d7",
       "title": "That App Idea You’ve Been Putting Off?",
       "url": "https://blog.jetbrains.com/kotlin/2026/12/that-app-idea-you-ve-been-putting-off/",
@@ -356,33 +382,6 @@
       "category": "mobile",
       "publishedAt": "2026-12-17T19:46:24.000Z",
       "imageUrl": "https://global.discourse-cdn.com/swift/original/1X/0a90dde98a223f5841eeca49d89dc9f57592e8d6.png"
-    },
-    {
-      "id": "e92f8f9a3279",
-      "title": "The Accessibility Debt Of Vibe Coding",
-      "url": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/",
-      "source": "Smashing Magazine",
-      "category": "frontend",
-      "publishedAt": "2026-12-17T08:00:00.000Z",
-      "imageUrl": "https://files.smashing.media/articles/accessibility-debt-vibe-coding/1-code-accessibility-elements.png"
-    },
-    {
-      "id": "7eadef5e2364",
-      "title": "Introducing Kotlin Long-Term Security Support",
-      "url": "https://blog.jetbrains.com/kotlin/2026/12/introducing-kotlin-long-term-security-support/",
-      "source": "Kotlin Blog",
-      "category": "languages",
-      "publishedAt": "2026-12-16T07:37:43.000Z",
-      "imageUrl": "https://blog.jetbrains.com/wp-content/uploads/2026/12/1360-336.png"
-    },
-    {
-      "id": "9dadb4b994bc",
-      "title": "Wrapping Up the Year: Angular 22 Highlights, Resource Snapshots, and Signal-First Mastery ⚡",
-      "url": "https://blog.angular.dev/wrapping-up-the-year-angular-22-highlights-resource-snapshots-and-signal-first-mastery-ac07050176d7?source=rss----447683c3d9a3---4",
-      "source": "Angular Blog",
-      "category": "frontend",
-      "publishedAt": "2026-12-11T15:01:06.000Z",
-      "imageUrl": "https://cdn-images-1.medium.com/max/960/1*qnmAu_s5cDqInEIYfrk5gw.png"
     },
     {
       "id": "c8fbce3971d8",
